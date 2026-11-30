@@ -1,76 +1,4 @@
 {
-  "https://thenextweb.com/news/langchain-300m-series-c-3bn-valuation-capitalg-langsmith": {
-    "image": "https://media.thenextweb.com/2026/11/langchain-series-c-300m-3bn-valuation-announcement.jpg",
-    "fetchedAt": 1794862263582
-  },
-  "https://thenextweb.com/news/google-admob-ai-agents-claude-code-codex-ask-admob": {
-    "image": "https://media.thenextweb.com/2026/11/google-logo-3d-icon-dark-background.jpg",
-    "fetchedAt": 1794862264153
-  },
-  "https://thenextweb.com/news/noeri-110m-stanford-yejin-choi-carlos-guestrin-menlo-nvidia": {
-    "image": "https://media.thenextweb.com/2026/11/yejin-choi-carlos-guestrin-noeri-co-founders.jpg",
-    "fetchedAt": 1794862264693
-  },
-  "https://www.techmeme.com/261116/p35#a261116p35": {
-    "image": null,
-    "fetchedAt": 1794862265261
-  },
-  "https://www.techmeme.com/261116/p33#a261116p33": {
-    "image": null,
-    "fetchedAt": 1794862265695
-  },
-  "https://sifted.eu/articles/robotics-software-ai-funding-round-mosaico/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=1890,quality=75,fit=cover,format=auto/wp-content/uploads/2026/11/13125615/Founders-3-L-R_-Federico-Cabassi-Gabriele-Lini-and-Francesco-Di-Corato-credit_Tobia-Schito-Otik-Studio.jpg",
-    "fetchedAt": 1794862269048
-  },
-  "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/": {
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/bharat-semi-co-founders-vinayak-dalmia-vrinda-kapoor.jpg?resize=1200,800",
-    "fetchedAt": 1794862269525
-  },
-  "https://www.techmeme.com/261116/p40#a261116p40": {
-    "image": null,
-    "fetchedAt": 1794862270098
-  },
-  "https://www.geekwire.com/2026/former-uw-ai-researchers-yejin-choi-and-carlos-guestrin-raise-110m-for-ai-startup-noeri/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/11/noeri-choi-guestrin.jpg",
-    "fetchedAt": 1794862270509
-  },
-  "https://www.techmeme.com/261116/p36#a261116p36": {
-    "image": null,
-    "fetchedAt": 1794862270956
-  },
-  "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK155_OPEN_AI_4_CVirginia_D.png?quality=90&strip=all&crop=0%2C10.742221417566%2C100%2C78.515557164868&w=1200",
-    "fetchedAt": 1794862271422
-  },
-  "https://www.theverge.com/ai-artificial-intelligence/1034787/sam-altman-ram-shortage-semafor": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/gettyimages-1778705436.jpg?quality=90&strip=all&crop=0%2C12.629941573716%2C100%2C74.740116852568&w=1200",
-    "fetchedAt": 1794862271814
-  },
-  "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2231573847-1024x648.jpg",
-    "fetchedAt": 1794862272525
-  },
-  "https://www.theverge.com/gadgets/1034339/sony-black-friday-game-sale-2026-deals": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/EA-Sports-FC-27.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1794862272922
-  },
-  "https://www.theverge.com/science/1034694/nuclear-energy-constellation-earnings-data-centers-democrats": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2227026671.jpg?quality=90&strip=all&crop=0%2C10.729149249175%2C100%2C78.54170150165&w=1200",
-    "fetchedAt": 1794862273336
-  },
-  "https://www.theverge.com/ai-artificial-intelligence/1034668/data-centers-electricity-climate-pollution-study-harvard": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1794862273740
-  },
-  "https://arstechnica.com/tech-policy/2026/11/comcast-falsely-advertises-cable-internet-as-fiber-powered-att-lawsuit-says/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2022/11/getty-comcast-van-1152x648.jpg",
-    "fetchedAt": 1794862274183
-  },
-  "https://www.techmeme.com/261116/p42#a261116p42": {
-    "image": null,
-    "fetchedAt": 1794862274611
-  },
   "https://sifted.eu/articles/genesis-ai-raises-500m/": {
     "image": "https://content.sifted.eu/wp-content/uploads/2026/11/17134637/image6-1024x686.png",
     "fetchedAt": 1794944404622
@@ -982,5 +910,77 @@
   "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026": {
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25490123/matt_smith.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
     "fetchedAt": 1795978989719
+  },
+  "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/": {
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/11/27155350/Steve-Brierley-landscape-scaled.jpg",
+    "fetchedAt": 1796083085927
+  },
+  "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/11/aws-quick-sphere.jpg",
+    "fetchedAt": 1796083086373
+  },
+  "https://www.techmeme.com/261130/p48#a261130p48": {
+    "image": null,
+    "fetchedAt": 1796083086754
+  },
+  "https://thenextweb.com/news/spacex-tesla-merger-eu-china-scrutiny-20-percent-premium": {
+    "image": "https://media.thenextweb.com/2026/10/starlink-logo-phone-elon-musk-blurred.jpg",
+    "fetchedAt": 1796083087967
+  },
+  "https://thenextweb.com/news/anthropic-next-model-delay-amodei-speed-limit-congress": {
+    "image": "https://media.thenextweb.com/2026/10/dario-amodei-world-economic-forum-davos-2025.jpg",
+    "fetchedAt": 1796083088533
+  },
+  "https://www.techmeme.com/261130/p45#a261130p45": {
+    "image": null,
+    "fetchedAt": 1796083088895
+  },
+  "https://www.techmeme.com/261130/p43#a261130p43": {
+    "image": null,
+    "fetchedAt": 1796083089265
+  },
+  "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
+    "fetchedAt": 1796083089983
+  },
+  "https://thenextweb.com/news/nvidia-israel-200000-gpus-2030-neoclouds": {
+    "image": "https://media.thenextweb.com/2026/10/nvidia-logo-sign-building-exterior-trees.jpg",
+    "fetchedAt": 1796083090535
+  },
+  "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/": {
+    "image": "https://news.crunchbase.com/wp-content/uploads/2021/03/startup_funding.jpg",
+    "fetchedAt": 1796083091127
+  },
+  "https://www.techmeme.com/261130/p50#a261130p50": {
+    "image": null,
+    "fetchedAt": 1796083091497
+  },
+  "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2270382580-1152x648-1796077367.jpg",
+    "fetchedAt": 1796083091934
+  },
+  "https://www.techmeme.com/261130/p49#a261130p49": {
+    "image": null,
+    "fetchedAt": 1796083092295
+  },
+  "https://www.geekwire.com/2026/wash-gov-ferguson-vows-most-comprehensive-data-center-regulations-in-the-country/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/11/Data-centers-GovDelivery.png",
+    "fetchedAt": 1796083092731
+  },
+  "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/257597_Asus_ROG_Flow_Z13_2025_ADiBenedetto_0003.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "fetchedAt": 1796083093204
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+    "fetchedAt": 1796083093603
+  },
+  "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png",
+    "fetchedAt": 1796083094039
+  },
+  "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
+    "fetchedAt": 1796083094474
   }
 }
