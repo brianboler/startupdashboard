@@ -1,76 +1,4 @@
 {
-  "https://sifted.eu/articles/genesis-ai-raises-500m/": {
-    "image": "https://content.sifted.eu/wp-content/uploads/2026/11/17134637/image6-1024x686.png",
-    "fetchedAt": 1794944404622
-  },
-  "https://www.techmeme.com/261117/p39#a261117p39": {
-    "image": null,
-    "fetchedAt": 1794944405049
-  },
-  "https://www.techmeme.com/261117/p45#a261117p45": {
-    "image": null,
-    "fetchedAt": 1794944405422
-  },
-  "https://www.techmeme.com/261117/p44#a261117p44": {
-    "image": null,
-    "fetchedAt": 1794944405795
-  },
-  "https://www.techmeme.com/261117/p43#a261117p43": {
-    "image": null,
-    "fetchedAt": 1794944406182
-  },
-  "https://www.techmeme.com/261117/p41#a261117p41": {
-    "image": null,
-    "fetchedAt": 1794944406561
-  },
-  "https://news.crunchbase.com/venture/robot-factory-workers-genesis-ai-fundraise/": {
-    "image": "https://news.crunchbase.com/wp-content/uploads/AI-manufacturing.jpg",
-    "fetchedAt": 1794944407059
-  },
-  "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Tasks-in-Gemini.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-    "fetchedAt": 1794944407559
-  },
-  "https://techcrunch.com/2026/11/17/pedestal-ai-raises-4-7-million-to-agentify-the-supply-chain/": {
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/Pedestal-Cofounders-Photo-November-2026.jpg?resize=1200,800",
-    "fetchedAt": 1794944407976
-  },
-  "https://arstechnica.com/ai/2026/11/google-will-let-you-opt-out-of-ai-training-in-gemini-without-losing-your-history/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-5-1152x648.jpg",
-    "fetchedAt": 1794944408508
-  },
-  "https://www.techmeme.com/261117/p48#a261117p48": {
-    "image": null,
-    "fetchedAt": 1794944408943
-  },
-  "https://www.theverge.com/gadgets/1035085/jbl-tour-one-m3-deal-sale-black-friday-2026": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25819374/jbl2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1794944409347
-  },
-  "https://thenextweb.com/news/anthropic-linked-billing-claude-api-customers-pay": {
-    "image": "https://media.thenextweb.com/2026/10/anthropic-sign-office-building-entrance.jpg",
-    "fetchedAt": 1794944410020
-  },
-  "https://www.geekwire.com/2026/seattle-tech-vet-and-sounders-fc-minority-owner-chee-chew-joins-front-office-to-lead-ai-push/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/11/chee-profilepic.jpg",
-    "fetchedAt": 1794944410436
-  },
-  "https://www.techmeme.com/261117/p47#a261117p47": {
-    "image": null,
-    "fetchedAt": 1794944410810
-  },
-  "https://www.techmeme.com/261117/p46#a261117p46": {
-    "image": null,
-    "fetchedAt": 1794944411206
-  },
-  "https://www.theverge.com/tech/1035740/meta-instagram-direct-messaging-app": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/meta-instagram-direct-app-screenshots.jpeg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-    "fetchedAt": 1794944411605
-  },
-  "https://www.theverge.com/transportation/1035318/amflow-ue-carbon-pro-commuter-ebike-dji-avinox-price-specs": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/UE-Pro-Beauty-Shots_UE-pro_01.jpg?quality=90&strip=all&crop=0%2C11.049190129779%2C100%2C77.901619740443&w=1200",
-    "fetchedAt": 1794944412004
-  },
   "https://sifted.eu/articles/disseqt-ai-agents-rogue/": {
     "image": "https://images.sifted.eu/cdn-cgi/image/width=1745,quality=75,fit=cover,format=auto/wp-content/uploads/2026/11/17133800/nobackground-e1794922722988.png",
     "fetchedAt": 1795029484017
@@ -982,5 +910,69 @@
   "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/": {
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
     "fetchedAt": 1796083094474
+  },
+  "https://www.techmeme.com/261201/p63#a261201p63": {
+    "image": null,
+    "fetchedAt": 1796200322497
+  },
+  "https://www.geekwire.com/2026/stripe-acquires-archastro-a-seattle-ai-startup-led-by-a-former-exec-at-the-payments-giant/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/11/archastro.jpeg",
+    "fetchedAt": 1796200322969
+  },
+  "https://www.techmeme.com/261201/p59#a261201p59": {
+    "image": null,
+    "fetchedAt": 1796200323338
+  },
+  "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/": {
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Eon-Founders.jpeg?resize=1200,803",
+    "fetchedAt": 1796200323767
+  },
+  "https://thenextweb.com/news/deliverance-ai-mick-mcneil-ai-agents-prompt-injection-accountability": {
+    "image": "https://media.thenextweb.com/2026/12/mick-mcneil-deliverance-ai-headshot.jpg",
+    "fetchedAt": 1796200324268
+  },
+  "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/desantis-ergo-keynote-wide.jpg",
+    "fetchedAt": 1796200324688
+  },
+  "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/": {
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/11/30133657/Reonic-founders-scaled.jpg",
+    "fetchedAt": 1796200326932
+  },
+  "https://www.techmeme.com/261202/p3#a261202p3": {
+    "image": null,
+    "fetchedAt": 1796200327299
+  },
+  "https://www.techmeme.com/261202/p2#a261202p2": {
+    "image": null,
+    "fetchedAt": 1796200327658
+  },
+  "https://www.techmeme.com/261202/p1#a261202p1": {
+    "image": null,
+    "fetchedAt": 1796200328026
+  },
+  "https://thenextweb.com/news/cisco-thales-alenia-space-orbital-computing": {
+    "image": "https://media.thenextweb.com/2026/12/satellite-constellation-laser-links-earth.jpg",
+    "fetchedAt": 1796200328560
+  },
+  "https://sifted.eu/articles/planet-a-second-fund-200m/": {
+    "image": "https://content.sifted.eu/wp-content/uploads/2026/12/01205429/Screenshot-2026-12-01-at-20.54.18-1024x670.png",
+    "fetchedAt": 1796200329925
+  },
+  "https://www.techmeme.com/261202/p4#a261202p4": {
+    "image": null,
+    "fetchedAt": 1796200330294
+  },
+  "https://sifted.eu/articles/devotion-labs-founding-team/": {
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=1280,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/01154336/Kevin-Li.jpeg",
+    "fetchedAt": 1796200331622
+  },
+  "https://sifted.eu/articles/uk-ai-ambitions-collide-with-mounting-safety-fears/": {
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/01165109/markus-spiske-FXFz-sW0uwo-unsplash-scaled.jpg",
+    "fetchedAt": 1796200332955
+  },
+  "https://sifted.eu/articles/initiativ-e4m-seed/": {
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/01162249/INITATIV-Founders--scaled.jpg",
+    "fetchedAt": 1796200334247
   }
 }
