@@ -1,140 +1,4 @@
 {
-  "https://thenextweb.com/news/model-ml-250m-series-b-1-5bn-valuation-ai-agents-bankers": {
-    "image": "https://media.thenextweb.com/2026/11/chaz-arnie-englander-model-ml-founders-london-rooftop.jpg",
-    "fetchedAt": 1795116242837
-  },
-  "https://www.techmeme.com/261119/p41#a261119p41": {
-    "image": null,
-    "fetchedAt": 1795116243222
-  },
-  "https://www.geekwire.com/2026/google-acquires-seattle-startup-howie-and-its-ai-scheduling-assistant/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2025/09/IMG_5024.png",
-    "fetchedAt": 1795116243671
-  },
-  "https://www.techmeme.com/261119/p48#a261119p48": {
-    "image": null,
-    "fetchedAt": 1795116244043
-  },
-  "https://www.techmeme.com/261119/p47#a261119p47": {
-    "image": null,
-    "fetchedAt": 1795116244406
-  },
-  "https://www.geekwire.com/2026/amazons-18b-bet-on-anthropic-tops-200b-in-the-claude-makers-historic-market-debut/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/11/anthropic-ipo-nasdaq.jpg",
-    "fetchedAt": 1795116244806
-  },
-  "https://www.techmeme.com/261119/p43#a261119p43": {
-    "image": null,
-    "fetchedAt": 1795116245171
-  },
-  "https://thenextweb.com/news/google-blue-origin-new-glenn-project-suncatcher-2029": {
-    "image": "https://media.thenextweb.com/2026/11/google-london-office-entrance-pancras-square-sign.jpg",
-    "fetchedAt": 1795116245745
-  },
-  "https://sifted.eu/articles/menlo-ventures-podcast/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=1080,quality=75,fit=cover,format=auto/wp-content/uploads/2026/11/19135100/Screenshot-2026-11-19-at-15.14.23.png",
-    "fetchedAt": 1795116249051
-  },
-  "https://techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents/": {
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/unsiloed-AI-founders-adnan-abbas-aman-mishra.jpg?resize=1200,800",
-    "fetchedAt": 1795116249505
-  },
-  "https://www.theverge.com/news/1037951/instagram-amazon-affiliate-links-influencers-ads": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK070_INSTAGRAM__A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1795116249917
-  },
-  "https://arstechnica.com/science/2026/11/llms-will-provide-accurate-climate-info-except-when-they-wont/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-465648135-1024x648.jpg",
-    "fetchedAt": 1795116250541
-  },
-  "https://thenextweb.com/news/microsoft-mai-code-2-licensed-weights-ignite": {
-    "image": "https://media.thenextweb.com/2026/11/mustafa-suleyman-microsoft-ai-ignite-2026-mai-models-stage.jpg",
-    "fetchedAt": 1795116251199
-  },
-  "https://www.theverge.com/gadgets/1037042/sonos-black-friday-2026-speaker-soundbar-deals-sale": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268417_Sonos_Play_speaker_JHiggins_0001.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1795116251598
-  },
-  "https://www.techmeme.com/261119/p46#a261119p46": {
-    "image": null,
-    "fetchedAt": 1795116251980
-  },
-  "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/M6_MBP_hero2.jpg?quality=90&strip=all&crop=0%2C10.738463156834%2C100%2C78.523073686333&w=1200",
-    "fetchedAt": 1795116252379
-  },
-  "https://www.theverge.com/tech/1037848/motorola-razr-flex-wide-foldable-folding-smartphone-android-leak": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/moto1.jpg?quality=90&strip=all&crop=0%2C10.76530282464%2C100%2C78.469394350721&w=1200",
-    "fetchedAt": 1795116252782
-  },
-  "https://www.theverge.com/policy/1037804/elon-musk-maga-dealbook": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2176995336.jpg?quality=90&strip=all&crop=0%2C10.72916714381%2C100%2C78.541665712379&w=1200",
-    "fetchedAt": 1795116253179
-  },
-  "https://www.techmeme.com/261120/p19#a261120p19": {
-    "image": null,
-    "fetchedAt": 1795201262024
-  },
-  "https://sifted.eu/articles/hoplite-raise-stripe-founders/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=656,quality=75,fit=cover,format=auto/wp-content/uploads/2026/11/20123002/Screenshot-2026-11-20-at-13.29.41.png",
-    "fetchedAt": 1795201264010
-  },
-  "https://www.geekwire.com/2026/john-deere-acquires-orchard-robotics-an-ai-farming-startup-with-seattle-ties/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/11/Orchard-Robotics-camera-system.jpg",
-    "fetchedAt": 1795201264437
-  },
-  "https://thenextweb.com/news/apple-ai-agent-job-listing-computer-use-bloomberg": {
-    "image": "https://media.thenextweb.com/2026/11/apple-logo-store-window-silhouettes-black-white.jpg",
-    "fetchedAt": 1795201264953
-  },
-  "https://www.techmeme.com/261120/p21#a261120p21": {
-    "image": null,
-    "fetchedAt": 1795201265318
-  },
-  "https://www.theverge.com/tech/1038834/google-assistant-smart-speakers-nest-app-killed-shut-down": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/21935903/dseifert-nest-audio-4225-1.0.jpeg?quality=90&strip=all&crop=0%2C17.255102056085%2C100%2C78.526549844458&w=1200",
-    "fetchedAt": 1795201265810
-  },
-  "https://thenextweb.com/news/openai-dots-chatgpt-plus-test-business-standard": {
-    "image": "https://media.thenextweb.com/2026/10/openai-about-page-laptop-screen-close-up.jpg",
-    "fetchedAt": 1795201266293
-  },
-  "https://www.geekwire.com/2026/startup-spotlight-an-engineers-search-for-better-safer-baby-products-led-him-to-launch-birch/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/11/GK2-1260x839.png",
-    "fetchedAt": 1795201266688
-  },
-  "https://www.geekwire.com/2026/how-the-surge-in-ai-discovered-bugs-is-straining-microsoft-security-and-threatening-tech-stability/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/11/windows-update-laptop-unsplash.jpg",
-    "fetchedAt": 1795201267089
-  },
-  "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2305894185.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1795201267487
-  },
-  "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK466_ELECTION_2024_CVirginia_E.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-    "fetchedAt": 1795201267889
-  },
-  "https://www.techmeme.com/261120/p24#a261120p24": {
-    "image": null,
-    "fetchedAt": 1795201268248
-  },
-  "https://www.techmeme.com/261120/p23#a261120p23": {
-    "image": null,
-    "fetchedAt": 1795201268607
-  },
-  "https://www.techmeme.com/261120/p22#a261120p22": {
-    "image": null,
-    "fetchedAt": 1795201268977
-  },
-  "https://thenextweb.com/news/youtube-3b-settlement-school-districts-social-media-addiction": {
-    "image": "https://media.thenextweb.com/2026/10/youtube-logo-screen-keynote-cannes-lions-2026.jpg",
-    "fetchedAt": 1795201269454
-  },
-  "https://www.theverge.com/gadgets/1037749/microsd-express-card-nintendo-switch-2-black-friday-2026-deal-sale": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Samsung-P9-MicroSD-Express-Card.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1795201269859
-  },
   "https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics/": {
     "image": "https://news.crunchbase.com/wp-content/uploads/Top_10_.jpeg",
     "fetchedAt": 1795283702137
@@ -974,5 +838,73 @@
   "https://thenextweb.com/news/eu-meta-scam-ads-dsa-findings": {
     "image": "https://media.thenextweb.com/2026/10/meta-logo-terracotta-tile-wall-arch.jpg",
     "fetchedAt": 1796303350226
+  },
+  "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2025/10/F5-Tower-Exterior-Lobby-01.jpg",
+    "fetchedAt": 1796413142654
+  },
+  "https://www.techmeme.com/261204/p24#a261204p24": {
+    "image": null,
+    "fetchedAt": 1796413143046
+  },
+  "https://www.techmeme.com/261204/p28#a261204p28": {
+    "image": null,
+    "fetchedAt": 1796413143409
+  },
+  "https://thenextweb.com/news/multiverse-computing-ash-compact-robot-model-edge-pi05": {
+    "image": "https://media.thenextweb.com/2026/10/ai-text-inside-open-human-head-3d-render.jpg",
+    "fetchedAt": 1796413144038
+  },
+  "https://www.geekwire.com/2026/amazons-twitch-taps-ex-google-exec-and-discord-chair-stephen-gillett-as-ceo/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Stephen-Gillett.jpg",
+    "fetchedAt": 1796413144515
+  },
+  "https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast/": {
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=1080,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/04084222/Freya-Anne-image-4.png",
+    "fetchedAt": 1796413146458
+  },
+  "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/": {
+    "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900",
+    "fetchedAt": 1796413146908
+  },
+  "https://www.geekwire.com/2026/tech-moves-icertis-names-ceo-qualtrics-gets-new-exec-twitch-ceo-to-step-down/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Sridhar-Profile-Photo.jpg",
+    "fetchedAt": 1796413147330
+  },
+  "https://thenextweb.com/news/ibm-cofrnets-open-source-continued-fraction-networks": {
+    "image": "https://media.thenextweb.com/2026/11/ibm-office-dubai-internet-city-2.jpg",
+    "fetchedAt": 1796413147910
+  },
+  "https://thenextweb.com/news/google-commitment-tuning-reasoning-models-without-rationales": {
+    "image": "https://media.thenextweb.com/2026/11/google-logo-3d-icon-dark-background.jpg",
+    "fetchedAt": 1796413148513
+  },
+  "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "fetchedAt": 1796413149069
+  },
+  "https://www.geekwire.com/2026/why-consumer-vc-pioneer-maveron-is-done-raising-money-after-28-years/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/maveron-stoffer-levitan.jpg",
+    "fetchedAt": 1796413149482
+  },
+  "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0%2C12.22929670334%2C100%2C75.541406593319&w=1200",
+    "fetchedAt": 1796413149884
+  },
+  "https://www.techmeme.com/261204/p27#a261204p27": {
+    "image": null,
+    "fetchedAt": 1796413150288
+  },
+  "https://www.techmeme.com/261204/p26#a261204p26": {
+    "image": null,
+    "fetchedAt": 1796413150671
+  },
+  "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg",
+    "fetchedAt": 1796413151371
+  },
+  "https://www.techmeme.com/261204/p25#a261204p25": {
+    "image": null,
+    "fetchedAt": 1796413151741
   }
 }
