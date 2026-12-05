@@ -1,76 +1,4 @@
 {
-  "https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics/": {
-    "image": "https://news.crunchbase.com/wp-content/uploads/Top_10_.jpeg",
-    "fetchedAt": 1795283702137
-  },
-  "https://www.techmeme.com/261121/p7#a261121p7": {
-    "image": null,
-    "fetchedAt": 1795283702546
-  },
-  "https://www.techmeme.com/261121/p4#a261121p4": {
-    "image": null,
-    "fetchedAt": 1795283702924
-  },
-  "https://www.techmeme.com/261121/p2#a261121p2": {
-    "image": null,
-    "fetchedAt": 1795283703307
-  },
-  "https://thenextweb.com/news/cursor-chinese-ai-models-house-report-sarvam-deepseek": {
-    "image": "https://media.thenextweb.com/2026/11/andy-feliciotti-isg8AL7-6uk-unsplash.jpg",
-    "fetchedAt": 1795283703853
-  },
-  "https://thenextweb.com/news/inkling-2-mini-thinking-machines-looped-open-weights-laptop": {
-    "image": "https://media.thenextweb.com/2026/11/inkling-2-mini-flight-simulator-macbook-airplane-mode.jpg",
-    "fetchedAt": 1795283704346
-  },
-  "https://www.techmeme.com/261121/p6#a261121p6": {
-    "image": null,
-    "fetchedAt": 1795283704728
-  },
-  "https://www.techmeme.com/261121/p5#a261121p5": {
-    "image": null,
-    "fetchedAt": 1795283705105
-  },
-  "https://www.techmeme.com/261121/p1#a261121p1": {
-    "image": null,
-    "fetchedAt": 1795283705470
-  },
-  "https://www.techmeme.com/261120/p43#a261120p43": {
-    "image": null,
-    "fetchedAt": 1795283705833
-  },
-  "https://www.theverge.com/tech/1039543/fbi-usda-hacked": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318430/akrales_220309_4977_0038.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1795283706364
-  },
-  "https://thenextweb.com/news/sk-hynix-kioxia-largest-shareholder-bond-conversion-14-1": {
-    "image": "https://media.thenextweb.com/2026/11/sk-hynix-booth-supercomputing-2026-illuminated-logo.jpg",
-    "fetchedAt": 1795283706855
-  },
-  "https://www.geekwire.com/2026/microsofts-final-outlook-outage-report-details-testing-gaps-and-safeguards-that-backfired/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/11/nadella-ignite-2026-1200.jpg",
-    "fetchedAt": 1795283707641
-  },
-  "https://thenextweb.com/news/etsy-ai-terms-sellers-close-shops-revise-policy": {
-    "image": "https://media.thenextweb.com/2026/11/etsy-app-orange-phone-wooden-table.jpg",
-    "fetchedAt": 1795283708156
-  },
-  "https://thenextweb.com/news/samsung-leadership-hwang-memory-choi-mobile-china-shipments": {
-    "image": "https://media.thenextweb.com/2026/11/samsung-digital-city-suwon-headquarters-gate.jpg",
-    "fetchedAt": 1795283708650
-  },
-  "https://thenextweb.com/news/databricks-valuation-225bn-funding-talks-ghodsi-ipo": {
-    "image": "https://media.thenextweb.com/2026/11/ali-ghodsi-databricks-ceo-headshot.jpg",
-    "fetchedAt": 1795283709140
-  },
-  "https://thenextweb.com/news/cognition-funding-75bn-valuation-bloomberg-devin": {
-    "image": "https://media.thenextweb.com/2026/11/scott-wu-cognition-ceo-headshot.jpg",
-    "fetchedAt": 1795283709661
-  },
-  "https://thenextweb.com/news/microsoft-to-do-retiring-planner-personal-accounts-wunderlist": {
-    "image": "https://media.thenextweb.com/2026/11/microsoft-365-apps-list-screen-outlook-teams.jpg",
-    "fetchedAt": 1795283710153
-  },
   "https://www.techmeme.com/261122/p7#a261122p7": {
     "image": null,
     "fetchedAt": 1795371362153
@@ -906,5 +834,73 @@
   "https://www.techmeme.com/261204/p25#a261204p25": {
     "image": null,
     "fetchedAt": 1796413151741
+  },
+  "https://www.geekwire.com/2026/eric-trumps-new-vc-fund-is-led-by-a-prominent-seattle-founders-son-already-backs-two-bezos-startups/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/eric-trump.jpeg",
+    "fetchedAt": 1796497682088
+  },
+  "https://www.techmeme.com/261205/p12#a261205p12": {
+    "image": null,
+    "fetchedAt": 1796497682461
+  },
+  "https://www.techmeme.com/261205/p7#a261205p7": {
+    "image": null,
+    "fetchedAt": 1796497682822
+  },
+  "https://www.techmeme.com/261205/p6#a261205p6": {
+    "image": null,
+    "fetchedAt": 1796497683193
+  },
+  "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo": {
+    "image": "https://media.thenextweb.com/2026/10/openai-logo-smartphone-red-screen.jpg",
+    "fetchedAt": 1796497683739
+  },
+  "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/": {
+    "image": "https://news.crunchbase.com/wp-content/uploads/health-tech-rx.jpg",
+    "fetchedAt": 1796497684220
+  },
+  "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C34.904013961606&w=1200",
+    "fetchedAt": 1796497684675
+  },
+  "https://www.geekwire.com/2026/amazons-new-customer-isnt-human-a-2b-satellite-bet-on-seattle-and-maverons-last-fund/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Matt-Garman_AWSreInvent2026-1.jpg",
+    "fetchedAt": 1796497685090
+  },
+  "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+    "fetchedAt": 1796497685532
+  },
+  "https://www.techmeme.com/261205/p4#a261205p4": {
+    "image": null,
+    "fetchedAt": 1796497685895
+  },
+  "https://thenextweb.com/news/mi6-chief-ai-crisis-hotlines-china-testing-before-release": {
+    "image": "https://media.thenextweb.com/2026/12/sis-building-mi6-headquarters-vauxhall-cross-london.jpg",
+    "fetchedAt": 1796497686374
+  },
+  "https://thenextweb.com/news/china-humanoid-robot-ethics-standard-one-click-emotional-switch": {
+    "image": "https://media.thenextweb.com/2026/11/fourier-gr-3-humanoid-robot-launch-stage-1920.jpg",
+    "fetchedAt": 1796497686849
+  },
+  "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation": {
+    "image": "https://media.thenextweb.com/2026/11/nvidia-voyager-headquarters-santa-clara-logo-sign.jpg",
+    "fetchedAt": 1796497687349
+  },
+  "https://www.techmeme.com/261205/p11#a261205p11": {
+    "image": null,
+    "fetchedAt": 1796497687709
+  },
+  "https://thenextweb.com/news/jensen-huang-transcript-house-138-times-do-not-recall": {
+    "image": "https://media.thenextweb.com/2026/12/jensen-huang-testifying-senate-banking-committee-2026.jpg",
+    "fetchedAt": 1796497688182
+  },
+  "https://www.techmeme.com/261205/p10#a261205p10": {
+    "image": null,
+    "fetchedAt": 1796497688542
+  },
+  "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&strip=all&crop=0%2C10.742156686491%2C100%2C78.515686627017&w=1200",
+    "fetchedAt": 1796497688944
   }
 }
