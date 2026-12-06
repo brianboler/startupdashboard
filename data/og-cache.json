@@ -1,76 +1,4 @@
 {
-  "https://www.techmeme.com/261122/p7#a261122p7": {
-    "image": null,
-    "fetchedAt": 1795371362153
-  },
-  "https://www.techmeme.com/261122/p5#a261122p5": {
-    "image": null,
-    "fetchedAt": 1795371362518
-  },
-  "https://www.techmeme.com/261122/p8#a261122p8": {
-    "image": null,
-    "fetchedAt": 1795371362883
-  },
-  "https://thenextweb.com/news/anthropic-researcher-claims-claude-helped-him-prove-the-riemann-hypothesis": {
-    "image": "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.jpg",
-    "fetchedAt": 1795371363443
-  },
-  "https://www.techmeme.com/261122/p4#a261122p4": {
-    "image": null,
-    "fetchedAt": 1795371363823
-  },
-  "https://www.techmeme.com/261122/p1#a261122p1": {
-    "image": null,
-    "fetchedAt": 1795371364199
-  },
-  "https://www.geekwire.com/2026/after-the-outlook-outage-mary-jo-foley-on-ignite-microsofts-ai-pitch-and-a-new-approach-to-the-press/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2023/03/GeekWirePodcast.png",
-    "fetchedAt": 1795371364639
-  },
-  "https://thenextweb.com/news/openai-research-agents-46-percent-tasks-2400-a-day-jagged-frontier": {
-    "image": "https://media.thenextweb.com/2026/11/openai-logo-phone-on-laptop-keyboard.jpg",
-    "fetchedAt": 1795371365143
-  },
-  "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/google-sign-logo-1152x648.jpg",
-    "fetchedAt": 1795371365655
-  },
-  "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Meta-El-Paso-data-center-2560x1440.jpg",
-    "fetchedAt": 1795371366058
-  },
-  "https://www.theverge.com/transportation/1039779/delta-flights-delayed-system-outage": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/gettyimages-2223798482.jpg?quality=90&strip=all&crop=0%2C10.740554568055%2C100%2C78.518890863889&w=1200",
-    "fetchedAt": 1795371366574
-  },
-  "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/j7yPmbNCP4I-HD.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-    "fetchedAt": 1795371366980
-  },
-  "https://www.theverge.com/gadgets/1037313/nintendo-switch-2-game-black-friday-cyber-monday-deal-sale": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/NS2_DonkeyKongBananza_SCRN_25.jpg?quality=90&strip=all&crop=0%2C3.453144302606%2C100%2C93.093711394788&w=1200",
-    "fetchedAt": 1795371367378
-  },
-  "https://www.theverge.com/entertainment/1039762/sheherazaad-khudgarzi-review": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/a3127600889_10.jpg?quality=90&strip=all&crop=0,23.821989528796,100,52.356020942408",
-    "fetchedAt": 1795371367762
-  },
-  "https://www.geekwire.com/2026/geekwire-weekly-roundup-2026-11-15/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2015/11/geekwire-week-in-review1.png",
-    "fetchedAt": 1795371368160
-  },
-  "https://www.theverge.com/tech/1039732/protesters-storm-meta-offices-in-india": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK043_VRG_Illo_N_Barclay_3_Meta.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1795371368567
-  },
-  "https://www.geekwire.com/2026/etzioni-on-ai-the-outage-conspiracy-theories-are-wrong-our-rush-to-patch-and-upgrade-is-the-culprit/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/11/faa-ground-stop-departure-board-toronto.jpg",
-    "fetchedAt": 1795371368970
-  },
-  "https://thenextweb.com/news/taiwan-widens-its-short-selling-ban-after-the-taiexs-worst-week-since-1991": {
-    "image": "https://media.thenextweb.com/2026/11/taiwan-flags-over-city-street.jpg",
-    "fetchedAt": 1795371369940
-  },
   "https://www.techmeme.com/261123/p41#a261123p41": {
     "image": null,
     "fetchedAt": 1795473002800
@@ -902,5 +830,69 @@
   "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale": {
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&strip=all&crop=0%2C10.742156686491%2C100%2C78.515686627017&w=1200",
     "fetchedAt": 1796497688944
+  },
+  "https://www.techmeme.com/261206/p7#a261206p7": {
+    "image": null,
+    "fetchedAt": 1796583902229
+  },
+  "https://www.techmeme.com/261206/p10#a261206p10": {
+    "image": null,
+    "fetchedAt": 1796583902614
+  },
+  "https://www.techmeme.com/261206/p9#a261206p9": {
+    "image": null,
+    "fetchedAt": 1796583902990
+  },
+  "https://thenextweb.com/news/tallinn-ai-training-moratorium-anthropic-pacing-nasdaq-100": {
+    "image": "https://media.thenextweb.com/2026/12/anthropic-logo-phone-screen.jpg",
+    "fetchedAt": 1796583903612
+  },
+  "https://www.techmeme.com/261206/p6#a261206p6": {
+    "image": null,
+    "fetchedAt": 1796583903988
+  },
+  "https://www.techmeme.com/261206/p8#a261206p8": {
+    "image": null,
+    "fetchedAt": 1796583904368
+  },
+  "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/": {
+    "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
+    "fetchedAt": 1796583904817
+  },
+  "https://thenextweb.com/news/deepseek-open-weights-safety-policy-frontier-models": {
+    "image": "https://media.thenextweb.com/2026/04/DeepSeek.jpg",
+    "fetchedAt": 1796583905319
+  },
+  "https://www.geekwire.com/2026/etzioni-on-ai-rands-top-ai-cyber-expert-loses-sleep-over-bioweapons-and-wants-you-to-check-your-router/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/sella-nevo-rand.jpg",
+    "fetchedAt": 1796583905742
+  },
+  "https://thenextweb.com/news/float-claude-code-insider-codebase-theft-bloomberg": {
+    "image": "https://media.thenextweb.com/2026/10/claude-opus-4-8-safeguards-notice-laptop.jpg",
+    "fetchedAt": 1796583906259
+  },
+  "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DSCF1155-EDIT.jpg?quality=90&strip=all&crop=0%2C10.737667300434%2C100%2C78.524665399133&w=1200",
+    "fetchedAt": 1796583906695
+  },
+  "https://www.geekwire.com/2026/microsoft-swore-it-didnt-overpay-for-facebook-then-sold-too-soon/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/microsoft-facebook-2007-clips.png",
+    "fetchedAt": 1796583907084
+  },
+  "https://www.geekwire.com/2026/a-little-piece-of-junk-from-amazon-snl-spoofs-holiday-gift-giving-and-where-all-that-plastic-ends-up/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/snlamazon.png",
+    "fetchedAt": 1796583907474
+  },
+  "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vought4-1152x648-1796576342.jpg",
+    "fetchedAt": 1796583907957
+  },
+  "https://thenextweb.com/news/blanche-nvidia-huang-no-evidence-crime-abc-this-week": {
+    "image": "https://media.thenextweb.com/2026/12/todd-blanche-attorney-general-doj-podium-remarks.jpg",
+    "fetchedAt": 1796583908462
+  },
+  "https://thenextweb.com/news/youtube-ai-music-subscription-royalties-voice-detection": {
+    "image": "https://media.thenextweb.com/2026/10/theres-only-one-youtube-slide-keynote-cannes-lions-2026.jpg",
+    "fetchedAt": 1796583908962
   }
 }
