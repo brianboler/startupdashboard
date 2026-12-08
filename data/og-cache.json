@@ -1,76 +1,4 @@
 {
-  "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/": {
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305298275.jpg?w=594",
-    "fetchedAt": 1795554183113
-  },
-  "https://www.techmeme.com/261124/p27#a261124p27": {
-    "image": null,
-    "fetchedAt": 1795554183515
-  },
-  "https://thenextweb.com/news/epochal-xai-cofounders-time-portal-forecasting": {
-    "image": "https://media.thenextweb.com/2026/11/blue-ai-letters-blurred-textured-background.jpg",
-    "fetchedAt": 1795554184120
-  },
-  "https://thenextweb.com/news/google-workspace-ai-agents-mcp-servers-rules": {
-    "image": "https://media.thenextweb.com/2026/11/google-logo-neon-sign-office-wall-sydney.jpg",
-    "fetchedAt": 1795554184663
-  },
-  "https://thenextweb.com/news/kaszek-650m-fund-latin-america-ai-startups": {
-    "image": "https://media.thenextweb.com/2026/11/hernan-kazah-kaszek-web-summit-rio-2025.jpg",
-    "fetchedAt": 1795554185230
-  },
-  "https://www.geekwire.com/2026/tech-moves-aws-nabs-salesforce-exec-former-openai-employees-launch-seattle-startup-portal-hire/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/11/Muralidhar-Krishnaprasad-horizontal.jpg",
-    "fetchedAt": 1795554185656
-  },
-  "https://sifted.eu/articles/black-forest-labs-nvidia-a16z-andreas-blattmann-interview/": {
-    "image": "https://content.sifted.eu/wp-content/uploads/2026/11/21102954/bfl-top-image-1024x336.png",
-    "fetchedAt": 1795554187715
-  },
-  "https://www.techmeme.com/261124/p34#a261124p34": {
-    "image": null,
-    "fetchedAt": 1795554188121
-  },
-  "https://thenextweb.com/news/anthropic-claude-skills-over-mcp-tasks-elicitation": {
-    "image": "https://media.thenextweb.com/2026/07/claude-cowork-sandbox-escape-mac-files-sharedroot.jpg",
-    "fetchedAt": 1795554188661
-  },
-  "https://www.theverge.com/gadgets/1040046/apple-tv-subscription-streaming-sale-deal-black-friday": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/Severance_Photo_021019.jpg?quality=90&strip=all&crop=10.208333333333%2C0%2C79.583333333333%2C100&w=1200",
-    "fetchedAt": 1795554189128
-  },
-  "https://www.techmeme.com/261124/p35#a261124p35": {
-    "image": null,
-    "fetchedAt": 1795554189508
-  },
-  "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-220180413-1152x648.jpeg",
-    "fetchedAt": 1795554190267
-  },
-  "https://www.theverge.com/tech/1041618/tiktok-down-outage": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25406817/STK051_TIKTOK_CVirginia_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1795554190659
-  },
-  "https://www.techmeme.com/261124/p33#a261124p33": {
-    "image": null,
-    "fetchedAt": 1795554191032
-  },
-  "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2300373989.jpg?quality=90&strip=all&crop=0%2C1.2974525602559%2C100%2C78.525377525853&w=1200",
-    "fetchedAt": 1795554191411
-  },
-  "https://arstechnica.com/health/2026/11/measles-death-toll-rises-to-14-as-national-case-tally-nears-6000/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/02/GettyImages-2152300024-1152x648.jpg",
-    "fetchedAt": 1795554191856
-  },
-  "https://www.theverge.com/policy/1041568/fisa-ndaa-blue-wave": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1795554192236
-  },
-  "https://www.techmeme.com/261124/p32#a261124p32": {
-    "image": null,
-    "fetchedAt": 1795554192608
-  },
   "https://www.techmeme.com/261125/p28#a261125p28": {
     "image": null,
     "fetchedAt": 1795638302277
@@ -898,5 +826,69 @@
   "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/": {
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-1024x648.jpg",
     "fetchedAt": 1796689331488
+  },
+  "https://www.techmeme.com/261208/p49#a261208p49": {
+    "image": null,
+    "fetchedAt": 1796768162524
+  },
+  "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/": {
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/ChatGPT-Flow-3.png?resize=1200,677",
+    "fetchedAt": 1796768163011
+  },
+  "https://www.techmeme.com/261208/p47#a261208p47": {
+    "image": null,
+    "fetchedAt": 1796768163392
+  },
+  "https://www.techmeme.com/261208/p45#a261208p45": {
+    "image": null,
+    "fetchedAt": 1796768163777
+  },
+  "https://www.geekwire.com/2026/brex-acquires-seattle-ai-startup-logic-to-build-agents-for-finance-teams/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2024/11/founders-photo.png",
+    "fetchedAt": 1796768164217
+  },
+  "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/": {
+    "image": "https://content.sifted.eu/wp-content/uploads/2026/12/08153543/Screenshot-2026-12-08-at-15.35.27-1024x565.png",
+    "fetchedAt": 1796768166384
+  },
+  "https://www.theverge.com/tech/1052352/apple-robot-homeview": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268864_Smart_home_photos_HMCRAE99.jpg?quality=90&strip=all&crop=0%2C10.761835884455%2C100%2C78.47632823109&w=1200",
+    "fetchedAt": 1796768166875
+  },
+  "https://www.techmeme.com/261208/p48#a261208p48": {
+    "image": null,
+    "fetchedAt": 1796768167268
+  },
+  "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
+    "fetchedAt": 1796768167816
+  },
+  "https://www.techmeme.com/261208/p44#a261208p44": {
+    "image": null,
+    "fetchedAt": 1796768168194
+  },
+  "https://www.techmeme.com/261208/p51#a261208p51": {
+    "image": null,
+    "fetchedAt": 1796768168573
+  },
+  "https://www.techmeme.com/261208/p50#a261208p50": {
+    "image": null,
+    "fetchedAt": 1796768168951
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "fetchedAt": 1796768169343
+  },
+  "https://www.techmeme.com/261208/p46#a261208p46": {
+    "image": null,
+    "fetchedAt": 1796768169723
+  },
+  "https://thenextweb.com/news/when-both-sides-have-ai-financial-crime-prevention": {
+    "image": "https://media.thenextweb.com/2026/10/ai-chip-render-light-blue-background.jpg",
+    "fetchedAt": 1796768170222
+  },
+  "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25214654/DSCF6066_3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "fetchedAt": 1796768170613
   }
 }
