@@ -1,64 +1,4 @@
 {
-  "https://www.techmeme.com/261125/p28#a261125p28": {
-    "image": null,
-    "fetchedAt": 1795638302277
-  },
-  "https://www.techmeme.com/261125/p31#a261125p31": {
-    "image": null,
-    "fetchedAt": 1795638302643
-  },
-  "https://thenextweb.com/news/every-17-5m-series-a-ai-native-media": {
-    "image": "https://media.thenextweb.com/2026/11/every-17-5m-series-a-graphic.jpg",
-    "fetchedAt": 1795638303261
-  },
-  "https://www.techmeme.com/261125/p30#a261125p30": {
-    "image": null,
-    "fetchedAt": 1795638303631
-  },
-  "https://www.techmeme.com/261125/p29#a261125p29": {
-    "image": null,
-    "fetchedAt": 1795638304012
-  },
-  "https://www.techmeme.com/261125/p26#a261125p26": {
-    "image": null,
-    "fetchedAt": 1795638304377
-  },
-  "https://www.techmeme.com/261125/p24#a261125p24": {
-    "image": null,
-    "fetchedAt": 1795638304742
-  },
-  "https://sifted.eu/articles/polyais-ex-machine-learning-chief-raises-20m-for-new-robotics-startup/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=1400,quality=75,fit=cover,format=auto/wp-content/uploads/2026/11/24161303/Copy-of-Team_photo_with_artist_Lute.jpeg",
-    "fetchedAt": 1795638307484
-  },
-  "https://sifted.eu/articles/how-to-build-an-ai-native-vc-fund/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/11/24164421/ai-native-fund-image-B-context-to-conviction-scaled.png",
-    "fetchedAt": 1795638309069
-  },
-  "https://thenextweb.com/news/openai-private-inference-testing-customers": {
-    "image": "https://media.thenextweb.com/2026/10/openai-logo-on-monitor-blue-wall.jpg",
-    "fetchedAt": 1795638309663
-  },
-  "https://www.techmeme.com/261125/p32#a261125p32": {
-    "image": null,
-    "fetchedAt": 1795638310060
-  },
-  "https://thenextweb.com/news/elevenlabs-33bn-valuation-funding-talks-2027": {
-    "image": "https://media.thenextweb.com/2026/09/elevenlabs-ashley-kramer-chief-revenue-officer-openai-ai-act-article-50.jpg",
-    "fetchedAt": 1795638310567
-  },
-  "https://www.theverge.com/science/1042109/us-army-detonation-lead-azide-explosives-iowa-ammunition-plant": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2306835116.jpg?quality=90&strip=all&crop=0%2C10.755695117778%2C100%2C78.488609764443&w=1200",
-    "fetchedAt": 1795638311102
-  },
-  "https://www.theverge.com/tech/1042409/1password-data-breach-leak": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKB339_1PASSWORD.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1795638311486
-  },
-  "https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1219679299-1152x648.jpg",
-    "fetchedAt": 1795638312063
-  },
   "https://www.techmeme.com/261126/p20#a261126p20": {
     "image": null,
     "fetchedAt": 1795723322723
@@ -890,5 +830,77 @@
   "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline": {
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25214654/DSCF6066_3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
     "fetchedAt": 1796768170613
+  },
+  "https://www.techmeme.com/261209/p46#a261209p46": {
+    "image": null,
+    "fetchedAt": 1796865602464
+  },
+  "https://www.techmeme.com/261209/p51#a261209p51": {
+    "image": null,
+    "fetchedAt": 1796865602827
+  },
+  "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/": {
+    "image": "https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg?resize=1200,725",
+    "fetchedAt": 1796865603298
+  },
+  "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/": {
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675",
+    "fetchedAt": 1796865603710
+  },
+  "https://www.geekwire.com/2026/ai-house-to-cover-visa-legal-costs-upfront-so-immigrant-founders-can-quit-their-jobs-and-launch/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Sonu-Jacob-Priyanka1.jpg",
+    "fetchedAt": 1796865604126
+  },
+  "https://www.techmeme.com/261209/p45#a261209p45": {
+    "image": null,
+    "fetchedAt": 1796865604496
+  },
+  "https://thenextweb.com/news/meta-muse-ai-agent-messenger-facebook": {
+    "image": "https://media.thenextweb.com/2026/10/facebook-meta-3d-app-icons-grey-background.jpg",
+    "fetchedAt": 1796865605080
+  },
+  "https://thenextweb.com/news/bytedance-ceo-liang-rubo-seed-ai-lab-reshuffle": {
+    "image": "https://media.thenextweb.com/2026/10/bytedance-sign-office-building-facade.jpg",
+    "fetchedAt": 1796865605634
+  },
+  "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/": {
+    "image": "https://news.crunchbase.com/wp-content/uploads/Nuclear.jpeg",
+    "fetchedAt": 1796865606158
+  },
+  "https://thenextweb.com/news/google-deepmind-cancer-research-uk-ai-fellowship-glasgow": {
+    "image": "https://media.thenextweb.com/2026/12/cancer-research-uk-scotland-institute-sign-glasgow.jpg",
+    "fetchedAt": 1796865606708
+  },
+  "https://www.techmeme.com/261209/p54#a261209p54": {
+    "image": null,
+    "fetchedAt": 1796865607071
+  },
+  "https://www.techmeme.com/261209/p53#a261209p53": {
+    "image": null,
+    "fetchedAt": 1796865607433
+  },
+  "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_7576323f465966792d0fb021acf5a8a81a16e9f9.1920x1080.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+    "fetchedAt": 1796865607913
+  },
+  "https://www.techmeme.com/261209/p52#a261209p52": {
+    "image": null,
+    "fetchedAt": 1796865608277
+  },
+  "https://www.techmeme.com/261209/p50#a261209p50": {
+    "image": null,
+    "fetchedAt": 1796865608639
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+    "fetchedAt": 1796865609022
+  },
+  "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/mars-odyssey-orbiter-pia04816.jpg",
+    "fetchedAt": 1796865609713
+  },
+  "https://www.techmeme.com/261209/p49#a261209p49": {
+    "image": null,
+    "fetchedAt": 1796865610128
   }
 }
