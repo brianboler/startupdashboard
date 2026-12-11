@@ -1,76 +1,4 @@
 {
-  "https://www.techmeme.com/261126/p20#a261126p20": {
-    "image": null,
-    "fetchedAt": 1795723322723
-  },
-  "https://www.techmeme.com/261126/p23#a261126p23": {
-    "image": null,
-    "fetchedAt": 1795723323094
-  },
-  "https://thenextweb.com/news/moonshot-distilling-google-meta-zai-glm-5-5-delay": {
-    "image": "https://media.thenextweb.com/2026/10/moonshot-ai-logo-smartphone-screen.jpg",
-    "fetchedAt": 1795723323709
-  },
-  "https://www.techmeme.com/261126/p16#a261126p16": {
-    "image": null,
-    "fetchedAt": 1795723324068
-  },
-  "https://techstackups.com/articles/google-workspace-ai-agents-mcp/": {
-    "image": "https://techstackups.com/img/articles/google-workspace-agent-api/cover.jpg",
-    "fetchedAt": 1795723324869
-  },
-  "https://thenextweb.com/news/huawei-hbm-ai-memory-samsung-sk-hynix-isscc": {
-    "image": "https://media.thenextweb.com/2026/11/huawei-sign-on-building.jpg",
-    "fetchedAt": 1795723325378
-  },
-  "https://www.techmeme.com/261126/p18#a261126p18": {
-    "image": null,
-    "fetchedAt": 1795723325738
-  },
-  "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=975,quality=75,fit=cover,format=auto/wp-content/uploads/2026/02/04150650/251222_Eleven-Labs3655-v1-1-e1770217781484.jpg",
-    "fetchedAt": 1795723327887
-  },
-  "https://sifted.eu/articles/anthropic-monzo-tom-blomfield-quits/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=469,quality=75,fit=cover,format=auto/wp-content/uploads/2023/03/03152359/Tom-Blomfield.png",
-    "fetchedAt": 1795723329322
-  },
-  "https://sifted.eu/articles/proxima-fusion-ceo-ai-bubble-japan-supply-chain/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=2000,quality=75,fit=cover,format=auto/wp-content/uploads/2026/11/25131426/Francesco-Sciortino-scaled-e1795612497731.jpg",
-    "fetchedAt": 1795723330861
-  },
-  "https://www.techmeme.com/261126/p24#a261126p24": {
-    "image": null,
-    "fetchedAt": 1795723331261
-  },
-  "https://thenextweb.com/news/memory-shortage-war-rooms-musk-samsung-wsj": {
-    "image": "https://media.thenextweb.com/2026/10/circuit-board-processor-chip-macro.jpg",
-    "fetchedAt": 1795723331760
-  },
-  "https://thenextweb.com/news/moxie-marlinspike-ai-surveillance-confer-encryption": {
-    "image": "https://media.thenextweb.com/2026/11/moxie-marlinspike-portrait-dark-jacket-outdoors.jpg",
-    "fetchedAt": 1795723332280
-  },
-  "https://thenextweb.com/news/rockstar-union-vote-iwgb-recognition-gta-vi-staff": {
-    "image": "https://media.thenextweb.com/2026/11/gta-vi-jason-lucia-key-art-rockstar.jpg",
-    "fetchedAt": 1795723332767
-  },
-  "https://thenextweb.com/news/microsoft-artex-salt-typhoon-north-korea-state-hackers": {
-    "image": "https://media.thenextweb.com/2026/10/microsoft-logo-experience-center-new-york.jpg",
-    "fetchedAt": 1795723333247
-  },
-  "https://thenextweb.com/news/firefox-mozilla-security-effort-27-percent-ai-bugs": {
-    "image": "https://media.thenextweb.com/2026/11/firefox-app-smartphone-logo.jpg",
-    "fetchedAt": 1795723333749
-  },
-  "https://www.theverge.com/gadgets/1042483/garmin-forerunner-265s-fitness-tracker-wearable-deal-sale-black-friday": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24483620/236554_Garmin_Forerunner_265S_AKrales_0072.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1795723334295
-  },
-  "https://thenextweb.com/news/volvo-humanoid-robots-hexagon-aeon-ghent": {
-    "image": "https://media.thenextweb.com/2026/11/volvo-aeon-humanoid-robot-ghent-training.jpg",
-    "fetchedAt": 1795723334772
-  },
   "https://www.techmeme.com/261127/p12#a261127p12": {
     "image": null,
     "fetchedAt": 1795809062555
@@ -902,5 +830,77 @@
   "https://www.techmeme.com/261209/p49#a261209p49": {
     "image": null,
     "fetchedAt": 1796865610128
+  },
+  "https://www.techmeme.com/261210/p50#a261210p50": {
+    "image": null,
+    "fetchedAt": 1796962322129
+  },
+  "https://www.techmeme.com/261210/p49#a261210p49": {
+    "image": null,
+    "fetchedAt": 1796962322491
+  },
+  "https://www.techmeme.com/261210/p47#a261210p47": {
+    "image": null,
+    "fetchedAt": 1796962322852
+  },
+  "https://www.techmeme.com/261210/p52#a261210p52": {
+    "image": null,
+    "fetchedAt": 1796962323218
+  },
+  "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+    "fetchedAt": 1796962323787
+  },
+  "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/": {
+    "image": "https://techcrunch.com/wp-content/uploads/2026/11/Raising-money.jpg?resize=1200,829",
+    "fetchedAt": 1796962324629
+  },
+  "https://thenextweb.com/news/aws-sagemaker-ai-glue-data-catalog-aws-context-agents": {
+    "image": "https://media.thenextweb.com/2026/11/aws-office-sign-houston-glass-building.jpg",
+    "fetchedAt": 1796962325670
+  },
+  "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+    "fetchedAt": 1796962326070
+  },
+  "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/": {
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
+    "fetchedAt": 1796962326488
+  },
+  "https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet/": {
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=800,quality=75,fit=cover,format=auto/wp-content/uploads/2025/10/31161635/mimics-Humanoid-Robot-Hands-Learn-from-Human-Action.jpg",
+    "fetchedAt": 1796962329011
+  },
+  "https://www.techmeme.com/261210/p56#a261210p56": {
+    "image": null,
+    "fetchedAt": 1796962329406
+  },
+  "https://www.geekwire.com/2026/mission-accomplished-portal-space-systems-starburst-1-space-vehicle-executes-first-orbital-maneuver/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/starburst.jpg",
+    "fetchedAt": 1796962329847
+  },
+  "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_V1kBCc0VT6.jpg?quality=90&strip=all&crop=0,3.5755524271998,100,92.8488951456",
+    "fetchedAt": 1796962330366
+  },
+  "https://www.techmeme.com/261210/p55#a261210p55": {
+    "image": null,
+    "fetchedAt": 1796962330731
+  },
+  "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/FalloutS2FLimage3_3000.jpg?quality=90&strip=all&crop=10.049166666667%2C0%2C79.901666666667%2C100&w=1200",
+    "fetchedAt": 1796962331127
+  },
+  "https://www.techmeme.com/261210/p54#a261210p54": {
+    "image": null,
+    "fetchedAt": 1796962331501
+  },
+  "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_58049.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+    "fetchedAt": 1796962331902
+  },
+  "https://www.techmeme.com/261210/p53#a261210p53": {
+    "image": null,
+    "fetchedAt": 1796962332269
   }
 }
