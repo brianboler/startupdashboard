@@ -1,76 +1,4 @@
 {
-  "https://www.techmeme.com/261129/p11#a261129p11": {
-    "image": null,
-    "fetchedAt": 1795978982390
-  },
-  "https://www.techmeme.com/261129/p7#a261129p7": {
-    "image": null,
-    "fetchedAt": 1795978982755
-  },
-  "https://www.techmeme.com/261129/p9#a261129p9": {
-    "image": null,
-    "fetchedAt": 1795978983118
-  },
-  "https://www.geekwire.com/2026/etzioni-on-ai-what-ai-cant-do-yet/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/11/ai-funhouse-mirror-robot.jpg",
-    "fetchedAt": 1795978983587
-  },
-  "https://thenextweb.com/news/musk-says-google-wants-to-rent-more-computing-power-from-spacex": {
-    "image": "https://media.thenextweb.com/2026/10/elon-musk-us-flags-new-golden-age-summit-white-house.jpg",
-    "fetchedAt": 1795978984145
-  },
-  "https://www.techmeme.com/261129/p6#a261129p6": {
-    "image": null,
-    "fetchedAt": 1795978984507
-  },
-  "https://www.techmeme.com/261129/p5#a261129p5": {
-    "image": null,
-    "fetchedAt": 1795978984872
-  },
-  "https://www.techmeme.com/261129/p4#a261129p4": {
-    "image": null,
-    "fetchedAt": 1795978985237
-  },
-  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": {
-    "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
-    "fetchedAt": 1795978985697
-  },
-  "https://thenextweb.com/news/openai-countersues-apple-suppliers-pressure-devices": {
-    "image": "https://media.thenextweb.com/2026/10/openai-about-page-laptop-screen-close-up.jpg",
-    "fetchedAt": 1795978986213
-  },
-  "https://www.techmeme.com/261129/p12#a261129p12": {
-    "image": null,
-    "fetchedAt": 1795978986577
-  },
-  "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268675_HP_HyperX_Omen_15_gaming_laptop_ADiBenedetto_0011.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1795978987106
-  },
-  "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/visionTOP-1152x648.jpg",
-    "fetchedAt": 1795978987720
-  },
-  "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268732_Dell_XPS_13_2026_review_ADiBenedetto_0016.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1795978988138
-  },
-  "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258218_Sony_Bravia_8_II_TV_JHiggins_0015.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1795978988543
-  },
-  "https://www.techmeme.com/261129/p10#a261129p10": {
-    "image": null,
-    "fetchedAt": 1795978988929
-  },
-  "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/VRG_VRH_GoPro_Site.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1795978989313
-  },
-  "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25490123/matt_smith.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1795978989719
-  },
   "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/": {
     "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/11/27155350/Steve-Brierley-landscape-scaled.jpg",
     "fetchedAt": 1796083085927
@@ -894,5 +822,65 @@
   "https://www.geekwire.com/2026/uncommon-thinkers-fruit-that-talks-rockets-that-run-on-explosions-a-nobel-prize-winner-and-more/": {
     "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/saf-alexis-mary-andrew-katherine-20261210_GeekWire_Gala_182.jpg",
     "fetchedAt": 1797129432904
+  },
+  "https://www.techmeme.com/261213/p19#a261213p19": {
+    "image": null,
+    "fetchedAt": 1797214982604
+  },
+  "https://www.techmeme.com/261213/p14#a261213p14": {
+    "image": null,
+    "fetchedAt": 1797214982969
+  },
+  "https://www.geekwire.com/2026/as-ai-changes-jobs-microsoft-sees-a-cautionary-tale-in-a-legendary-tech-industry-flameout/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/microsoft-shareholder-meeting-2026-qa.jpg",
+    "fetchedAt": 1797214983466
+  },
+  "https://www.techmeme.com/261213/p21#a261213p21": {
+    "image": null,
+    "fetchedAt": 1797214983847
+  },
+  "https://thenextweb.com/news/daniela-amodei-anthropic-doom-fears-huang-export-controls-podcast": {
+    "image": "https://media.thenextweb.com/2026/10/daniela-amodei-anthropic-president-press-kit.jpg",
+    "fetchedAt": 1797214984459
+  },
+  "https://www.techmeme.com/261213/p17#a261213p17": {
+    "image": null,
+    "fetchedAt": 1797214984826
+  },
+  "https://www.techmeme.com/261213/p16#a261213p16": {
+    "image": null,
+    "fetchedAt": 1797214985191
+  },
+  "https://www.techmeme.com/261213/p15#a261213p15": {
+    "image": null,
+    "fetchedAt": 1797214985557
+  },
+  "https://www.geekwire.com/2026/the-feds-went-after-nintendos-lockout-chip-and-the-chip-won/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/nintendo-1989-headlines.jpg",
+    "fetchedAt": 1797214985957
+  },
+  "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/": {
+    "image": null,
+    "fetchedAt": 1797214986390
+  },
+  "https://www.techmeme.com/261213/p23#a261213p23": {
+    "image": null,
+    "fetchedAt": 1797214986773
+  },
+  "https://www.techmeme.com/261213/p22#a261213p22": {
+    "image": null,
+    "fetchedAt": 1797214987139
+  },
+  "https://www.techmeme.com/261213/p20#a261213p20": {
+    "image": null,
+    "fetchedAt": 1797214987503
+  },
+  "https://www.techmeme.com/261213/p18#a261213p18": {
+    "image": null,
+    "fetchedAt": 1797214987881
+  },
+  "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C82.450426680958&w=1200",
+    "fetchedAt": 1797214988371
   }
 }
