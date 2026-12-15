@@ -1,76 +1,4 @@
 {
-  "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/11/27155350/Steve-Brierley-landscape-scaled.jpg",
-    "fetchedAt": 1796083085927
-  },
-  "https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/11/aws-quick-sphere.jpg",
-    "fetchedAt": 1796083086373
-  },
-  "https://www.techmeme.com/261130/p48#a261130p48": {
-    "image": null,
-    "fetchedAt": 1796083086754
-  },
-  "https://thenextweb.com/news/spacex-tesla-merger-eu-china-scrutiny-20-percent-premium": {
-    "image": "https://media.thenextweb.com/2026/10/starlink-logo-phone-elon-musk-blurred.jpg",
-    "fetchedAt": 1796083087967
-  },
-  "https://thenextweb.com/news/anthropic-next-model-delay-amodei-speed-limit-congress": {
-    "image": "https://media.thenextweb.com/2026/10/dario-amodei-world-economic-forum-davos-2025.jpg",
-    "fetchedAt": 1796083088533
-  },
-  "https://www.techmeme.com/261130/p45#a261130p45": {
-    "image": null,
-    "fetchedAt": 1796083088895
-  },
-  "https://www.techmeme.com/261130/p43#a261130p43": {
-    "image": null,
-    "fetchedAt": 1796083089265
-  },
-  "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg",
-    "fetchedAt": 1796083089983
-  },
-  "https://thenextweb.com/news/nvidia-israel-200000-gpus-2030-neoclouds": {
-    "image": "https://media.thenextweb.com/2026/10/nvidia-logo-sign-building-exterior-trees.jpg",
-    "fetchedAt": 1796083090535
-  },
-  "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/": {
-    "image": "https://news.crunchbase.com/wp-content/uploads/2021/03/startup_funding.jpg",
-    "fetchedAt": 1796083091127
-  },
-  "https://www.techmeme.com/261130/p50#a261130p50": {
-    "image": null,
-    "fetchedAt": 1796083091497
-  },
-  "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2270382580-1152x648-1796077367.jpg",
-    "fetchedAt": 1796083091934
-  },
-  "https://www.techmeme.com/261130/p49#a261130p49": {
-    "image": null,
-    "fetchedAt": 1796083092295
-  },
-  "https://www.geekwire.com/2026/wash-gov-ferguson-vows-most-comprehensive-data-center-regulations-in-the-country/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/11/Data-centers-GovDelivery.png",
-    "fetchedAt": 1796083092731
-  },
-  "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/257597_Asus_ROG_Flow_Z13_2025_ADiBenedetto_0003.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1796083093204
-  },
-  "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-    "fetchedAt": 1796083093603
-  },
-  "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png",
-    "fetchedAt": 1796083094039
-  },
-  "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
-    "fetchedAt": 1796083094474
-  },
   "https://www.techmeme.com/261201/p63#a261201p63": {
     "image": null,
     "fetchedAt": 1796200322497
@@ -882,5 +810,53 @@
   "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview": {
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C82.450426680958&w=1200",
     "fetchedAt": 1797214988371
+  },
+  "https://www.techmeme.com/261215/p6#a261215p6": {
+    "image": null,
+    "fetchedAt": 1797322801928
+  },
+  "https://www.techmeme.com/261215/p2#a261215p2": {
+    "image": null,
+    "fetchedAt": 1797322802297
+  },
+  "https://www.techmeme.com/261215/p7#a261215p7": {
+    "image": null,
+    "fetchedAt": 1797322802669
+  },
+  "https://www.techmeme.com/261215/p4#a261215p4": {
+    "image": null,
+    "fetchedAt": 1797322803038
+  },
+  "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2301906289.jpg?quality=90&strip=all&crop=0%2C5.2063996553462%2C100%2C78.524215886627&w=1200",
+    "fetchedAt": 1797322803629
+  },
+  "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/": {
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450",
+    "fetchedAt": 1797322804071
+  },
+  "https://www.techmeme.com/261215/p5#a261215p5": {
+    "image": null,
+    "fetchedAt": 1797322804442
+  },
+  "https://www.techmeme.com/261215/p3#a261215p3": {
+    "image": null,
+    "fetchedAt": 1797322804810
+  },
+  "https://www.techmeme.com/261215/p1#a261215p1": {
+    "image": null,
+    "fetchedAt": 1797322805172
+  },
+  "https://sifted.eu/articles/future-50-europe-2026-investors/": {
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/14175513/Speedinvest-Team-scaled.jpg",
+    "fetchedAt": 1797322808824
+  },
+  "https://thenextweb.com/news/360learning-acquires-simbel-training-management": {
+    "image": "https://media.thenextweb.com/2026/12/loic-jourdain-charles-gras-benjamin-marchal.jpg",
+    "fetchedAt": 1797322809330
+  },
+  "https://sifted.eu/articles/europes-most-wanted-50-q4/": {
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=1283,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/14214034/Mensch.jpg",
+    "fetchedAt": 1797322810541
   }
 }
