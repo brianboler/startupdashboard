@@ -1,68 +1,4 @@
 {
-  "https://www.techmeme.com/261201/p63#a261201p63": {
-    "image": null,
-    "fetchedAt": 1796200322497
-  },
-  "https://www.geekwire.com/2026/stripe-acquires-archastro-a-seattle-ai-startup-led-by-a-former-exec-at-the-payments-giant/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/11/archastro.jpeg",
-    "fetchedAt": 1796200322969
-  },
-  "https://www.techmeme.com/261201/p59#a261201p59": {
-    "image": null,
-    "fetchedAt": 1796200323338
-  },
-  "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/": {
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Eon-Founders.jpeg?resize=1200,803",
-    "fetchedAt": 1796200323767
-  },
-  "https://thenextweb.com/news/deliverance-ai-mick-mcneil-ai-agents-prompt-injection-accountability": {
-    "image": "https://media.thenextweb.com/2026/12/mick-mcneil-deliverance-ai-headshot.jpg",
-    "fetchedAt": 1796200324268
-  },
-  "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/desantis-ergo-keynote-wide.jpg",
-    "fetchedAt": 1796200324688
-  },
-  "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/11/30133657/Reonic-founders-scaled.jpg",
-    "fetchedAt": 1796200326932
-  },
-  "https://www.techmeme.com/261202/p3#a261202p3": {
-    "image": null,
-    "fetchedAt": 1796200327299
-  },
-  "https://www.techmeme.com/261202/p2#a261202p2": {
-    "image": null,
-    "fetchedAt": 1796200327658
-  },
-  "https://www.techmeme.com/261202/p1#a261202p1": {
-    "image": null,
-    "fetchedAt": 1796200328026
-  },
-  "https://thenextweb.com/news/cisco-thales-alenia-space-orbital-computing": {
-    "image": "https://media.thenextweb.com/2026/12/satellite-constellation-laser-links-earth.jpg",
-    "fetchedAt": 1796200328560
-  },
-  "https://sifted.eu/articles/planet-a-second-fund-200m/": {
-    "image": "https://content.sifted.eu/wp-content/uploads/2026/12/01205429/Screenshot-2026-12-01-at-20.54.18-1024x670.png",
-    "fetchedAt": 1796200329925
-  },
-  "https://www.techmeme.com/261202/p4#a261202p4": {
-    "image": null,
-    "fetchedAt": 1796200330294
-  },
-  "https://sifted.eu/articles/devotion-labs-founding-team/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=1280,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/01154336/Kevin-Li.jpeg",
-    "fetchedAt": 1796200331622
-  },
-  "https://sifted.eu/articles/uk-ai-ambitions-collide-with-mounting-safety-fears/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/01165109/markus-spiske-FXFz-sW0uwo-unsplash-scaled.jpg",
-    "fetchedAt": 1796200332955
-  },
-  "https://sifted.eu/articles/initiativ-e4m-seed/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/01162249/INITATIV-Founders--scaled.jpg",
-    "fetchedAt": 1796200334247
-  },
   "https://www.techmeme.com/261203/p21#a261203p21": {
     "image": null,
     "fetchedAt": 1796303342459
@@ -914,5 +850,77 @@
   "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027": {
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
     "fetchedAt": 1797397148003
+  },
+  "https://www.techmeme.com/261216/p61#a261216p61": {
+    "image": null,
+    "fetchedAt": 1797451922374
+  },
+  "https://www.techmeme.com/261216/p52#a261216p52": {
+    "image": null,
+    "fetchedAt": 1797451922767
+  },
+  "https://www.techmeme.com/261216/p60#a261216p60": {
+    "image": null,
+    "fetchedAt": 1797451923252
+  },
+  "https://www.techmeme.com/261216/p53#a261216p53": {
+    "image": null,
+    "fetchedAt": 1797451923655
+  },
+  "https://sifted.eu/articles/lore-space-spacex-alum-pre-seed-round/": {
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=1254,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/16155244/Lauren-Lyons-Lore-Space-CEO-and-Founder-e1797436379611.png",
+    "fetchedAt": 1797451925579
+  },
+  "https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon": {
+    "image": "https://media.thenextweb.com/2026/12/gemini-titanium-wordmark-blue-shield.jpg",
+    "fetchedAt": 1797451926583
+  },
+  "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps": {
+    "image": "https://media.thenextweb.com/2026/11/claude-website-thinking-partner-screen.jpg",
+    "fetchedAt": 1797451927193
+  },
+  "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
+    "fetchedAt": 1797451927741
+  },
+  "https://www.techmeme.com/261216/p56#a261216p56": {
+    "image": null,
+    "fetchedAt": 1797451928223
+  },
+  "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone": {
+    "image": "https://media.thenextweb.com/2026/10/dario-amodei-anthropic-logo-phone-screen.jpg",
+    "fetchedAt": 1797451928739
+  },
+  "https://thenextweb.com/news/eu-accepts-aliexpress-dsa-action-plan-illegal-products": {
+    "image": "https://media.thenextweb.com/2026/12/aliexpress-app-store-page-iphone-cards-desk.jpg",
+    "fetchedAt": 1797451929263
+  },
+  "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg",
+    "fetchedAt": 1797451929664
+  },
+  "https://thenextweb.com/news/apple-vision-pro-scaling-back-sales-stores-out-of-stock": {
+    "image": "https://media.thenextweb.com/2026/12/white-vr-headset-on-concrete-floor.jpg",
+    "fetchedAt": 1797451930175
+  },
+  "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg",
+    "fetchedAt": 1797451930571
+  },
+  "https://www.techmeme.com/261216/p59#a261216p59": {
+    "image": null,
+    "fetchedAt": 1797451930970
+  },
+  "https://www.theverge.com/reviews/691319/best-switch-2-cases": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257824_buying_guide_switch_2_case_CVirginia3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "fetchedAt": 1797451931449
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "fetchedAt": 1797451931842
+  },
+  "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+    "fetchedAt": 1797451932241
   }
 }
