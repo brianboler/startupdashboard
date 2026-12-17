@@ -1,76 +1,4 @@
 {
-  "https://www.techmeme.com/261203/p21#a261203p21": {
-    "image": null,
-    "fetchedAt": 1796303342459
-  },
-  "https://www.techmeme.com/261203/p26#a261203p26": {
-    "image": null,
-    "fetchedAt": 1796303342820
-  },
-  "https://www.techmeme.com/261203/p19#a261203p19": {
-    "image": null,
-    "fetchedAt": 1796303343205
-  },
-  "https://thenextweb.com/news/openai-spacex-deal-grok-build-cursor": {
-    "image": "https://media.thenextweb.com/2026/11/openai-logo-phone-on-laptop-keyboard.jpg",
-    "fetchedAt": 1796303343783
-  },
-  "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/": {
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014",
-    "fetchedAt": 1796303344240
-  },
-  "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
-    "fetchedAt": 1796303344764
-  },
-  "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-    "fetchedAt": 1796303345290
-  },
-  "https://www.geekwire.com/2026/aws-brings-claude-on-premises-racing-microsoft-and-google-for-customers-that-cant-use-the-cloud/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/anthropic-booth-reinvent-2026-cc.jpg",
-    "fetchedAt": 1796303345699
-  },
-  "https://www.dwarkesh.com/p/no-internal-external-gap": {
-    "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
-    "fetchedAt": 1796303346196
-  },
-  "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880": {
-    "image": "https://image.nextplatform.com/5313884.jpg?imageId=5313884&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-    "fetchedAt": 1796303346802
-  },
-  "https://thenextweb.com/news/anthropic-india-applied-ai-lab-2027": {
-    "image": "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.jpg",
-    "fetchedAt": 1796303347284
-  },
-  "https://www.techmeme.com/261203/p25#a261203p25": {
-    "image": null,
-    "fetchedAt": 1796303347671
-  },
-  "https://thenextweb.com/news/macron-ai-hiring-young-people-stupidity": {
-    "image": "https://media.thenextweb.com/2026/12/macron-adopt-ai-stage-backdrop.jpg",
-    "fetchedAt": 1796303348152
-  },
-  "https://www.techmeme.com/261203/p24#a261203p24": {
-    "image": null,
-    "fetchedAt": 1796303348519
-  },
-  "https://thenextweb.com/news/justteam-qhack-2026-quantum-coding-championship": {
-    "image": "https://media.thenextweb.com/2026/12/justteam-qhack-2026-winners-graphic.jpg",
-    "fetchedAt": 1796303349014
-  },
-  "https://www.techmeme.com/261203/p23#a261203p23": {
-    "image": null,
-    "fetchedAt": 1796303349373
-  },
-  "https://www.techmeme.com/261203/p22#a261203p22": {
-    "image": null,
-    "fetchedAt": 1796303349741
-  },
-  "https://thenextweb.com/news/eu-meta-scam-ads-dsa-findings": {
-    "image": "https://media.thenextweb.com/2026/10/meta-logo-terracotta-tile-wall-arch.jpg",
-    "fetchedAt": 1796303350226
-  },
   "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/": {
     "image": "https://cdn.geekwire.com/wp-content/uploads/2025/10/F5-Tower-Exterior-Lobby-01.jpg",
     "fetchedAt": 1796413142654
@@ -922,5 +850,73 @@
   "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc": {
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
     "fetchedAt": 1797451932241
+  },
+  "https://www.techmeme.com/261217/p39#a261217p39": {
+    "image": null,
+    "fetchedAt": 1797527162466
+  },
+  "https://www.techmeme.com/261217/p36#a261217p36": {
+    "image": null,
+    "fetchedAt": 1797527162871
+  },
+  "https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/": {
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=2022,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/07165522/viktor-ai-founders.png",
+    "fetchedAt": 1797527165216
+  },
+  "https://thenextweb.com/news/databricks-valuation-236bn-4bn-tpg-revenue-8bn": {
+    "image": "https://media.thenextweb.com/2026/11/databricks-data-ai-company-banner-cannes-lions-2026.jpg",
+    "fetchedAt": 1797527166086
+  },
+  "https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-international-expansion/": {
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=1200,quality=75,fit=cover,format=auto/wp-content/uploads/2026/03/24104810/yonder-team.jpg",
+    "fetchedAt": 1797527167459
+  },
+  "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-Fontana-PD-Nvidia-cargo-theft.jpeg",
+    "fetchedAt": 1797527167904
+  },
+  "https://www.techmeme.com/261217/p42#a261217p42": {
+    "image": null,
+    "fetchedAt": 1797527168387
+  },
+  "https://thenextweb.com/news/senators-lutnick-nvidia-chip-smuggling-hearing": {
+    "image": "https://media.thenextweb.com/2026/12/howard-lutnick-speaking-roundtable-usda-2026.jpg",
+    "fetchedAt": 1797527168877
+  },
+  "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "fetchedAt": 1797527169284
+  },
+  "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview/": {
+    "image": "https://news.crunchbase.com/wp-content/uploads/Money_Plane.jpg",
+    "fetchedAt": 1797527169747
+  },
+  "https://www.geekwire.com/2026/andy-jassy-says-amazon-will-likely-move-delivery-operations-out-of-nyc-if-bill-passes/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/amazonvan-1260x840.jpg",
+    "fetchedAt": 1797527170150
+  },
+  "https://thenextweb.com/news/glean-task-agents-assistant-scheduled-content-triggers": {
+    "image": "https://media.thenextweb.com/2026/12/glean-task-agent-draft-cards-purple-gradient.jpg",
+    "fetchedAt": 1797527170627
+  },
+  "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268538_Fitbit_Air_AKrales_0193.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "fetchedAt": 1797527171006
+  },
+  "https://thenextweb.com/news/meta-teen-limits-scroll-breaks-settlement-rollout": {
+    "image": "https://media.thenextweb.com/2026/12/instagram-teen-scroll-break-reminder-screens.jpg",
+    "fetchedAt": 1797527171482
+  },
+  "https://www.techmeme.com/261217/p41#a261217p41": {
+    "image": null,
+    "fetchedAt": 1797527171885
+  },
+  "https://thenextweb.com/news/nvidia-board-senate-new-york-probe-huang": {
+    "image": "https://media.thenextweb.com/2026/12/jensen-huang-stanford-talk-leather-jacket.jpg",
+    "fetchedAt": 1797527172356
+  },
+  "https://thenextweb.com/news/ardian-major-cybersecurity-incident-trustview": {
+    "image": "https://media.thenextweb.com/2026/12/ardian-red-logo-plaque-office-entrance.jpg",
+    "fetchedAt": 1797527172840
   }
 }
