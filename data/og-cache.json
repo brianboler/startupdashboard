@@ -918,5 +918,57 @@
   "https://thenextweb.com/news/ardian-major-cybersecurity-incident-trustview": {
     "image": "https://media.thenextweb.com/2026/12/ardian-red-logo-plaque-office-entrance.jpg",
     "fetchedAt": 1797527172840
+  },
+  "https://www.techmeme.com/261218/p19#a261218p19": {
+    "image": null,
+    "fetchedAt": 1797612002263
+  },
+  "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/": {
+    "image": "https://news.crunchbase.com/wp-content/uploads/piggybank-seesaw.jpg",
+    "fetchedAt": 1797612002849
+  },
+  "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+    "fetchedAt": 1797612003424
+  },
+  "https://www.techmeme.com/261218/p20#a261218p20": {
+    "image": null,
+    "fetchedAt": 1797612003808
+  },
+  "https://www.geekwire.com/2026/robotic-barista-maker-artly-raises-8-8m-to-sell-the-ai-that-trains-its-coffee-robots/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2022/10/20221006_GeekWire_Summit_349.jpg",
+    "fetchedAt": 1797612004250
+  },
+  "https://www.techmeme.com/261218/p11#a261218p11": {
+    "image": null,
+    "fetchedAt": 1797612004623
+  },
+  "https://www.techmeme.com/261218/p18#a261218p18": {
+    "image": null,
+    "fetchedAt": 1797612004998
+  },
+  "https://thenextweb.com/news/crux-series-c-100m-clean-energy-financing-ai": {
+    "image": "https://media.thenextweb.com/2026/12/crux-founders-alfred-johnson-allen-kramer.jpg",
+    "fetchedAt": 1797612005545
+  },
+  "https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/autofac-dd6bf025-40e6-4f31-acd0-4519a48e8bd2.jpeg",
+    "fetchedAt": 1797612005943
+  },
+  "https://thenextweb.com/news/lionsbot-series-b2-84-4m-freudenberg-cleaning-robots": {
+    "image": "https://media.thenextweb.com/2026/12/lionsbot-cleaning-robots-humanoid-lineup.jpg",
+    "fetchedAt": 1797612006428
+  },
+  "https://www.techmeme.com/261218/p17#a261218p17": {
+    "image": null,
+    "fetchedAt": 1797612006802
+  },
+  "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg",
+    "fetchedAt": 1797612007242
+  },
+  "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj": {
+    "image": "https://media.thenextweb.com/2026/12/atm-sign-lit-at-night-dark-street.jpg",
+    "fetchedAt": 1797612007726
   }
 }
