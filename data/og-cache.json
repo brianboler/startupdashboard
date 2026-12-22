@@ -1,76 +1,4 @@
 {
-  "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1796689322398
-  },
-  "https://sifted.eu/articles/viktor-ai-startup-funding-round/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=2022,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/07165522/viktor-ai-founders.png",
-    "fetchedAt": 1796689324384
-  },
-  "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private": {
-    "image": "https://media.thenextweb.com/2026/11/blue-ai-letters-blurred-textured-background.jpg",
-    "fetchedAt": 1796689324940
-  },
-  "https://www.geekwire.com/2026/blue-origin-raises-10b-in-its-first-outside-funding-round-with-amazon-among-the-investors/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/blue-origin-new-glenn-ng3-liftoff.jpg",
-    "fetchedAt": 1796689325373
-  },
-  "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/": {
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
-    "fetchedAt": 1796689325807
-  },
-  "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2": {
-    "image": null,
-    "fetchedAt": 1796689326286
-  },
-  "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d": {
-    "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreidue5dx2uycvua7aq6vblypoda4k4p357dyn5uzxmxxmyltcfnvia",
-    "fetchedAt": 1796689326876
-  },
-  "https://www.techmeme.com/261207/p61#a261207p61": {
-    "image": null,
-    "fetchedAt": 1796689327268
-  },
-  "https://www.techmeme.com/261207/p58#a261207p58": {
-    "image": null,
-    "fetchedAt": 1796689327643
-  },
-  "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers": {
-    "image": "https://media.thenextweb.com/2026/11/claude-website-thinking-partner-screen.jpg",
-    "fetchedAt": 1796689328133
-  },
-  "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Acer-Predator-Atlas-8-hero.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1796689328568
-  },
-  "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-roman-first-images-carina-featured.png?quality=90&strip=all&crop=0%2C2.547352578574%2C100%2C94.905294842852&w=1200",
-    "fetchedAt": 1796689328964
-  },
-  "https://www.techmeme.com/261207/p60#a261207p60": {
-    "image": null,
-    "fetchedAt": 1796689329330
-  },
-  "https://thenextweb.com/news/fault-mode-coverage-production-incidents-line-coverage": {
-    "image": "https://media.thenextweb.com/2026/12/hand-holding-smartphone-lines-of-code-unsplash.jpg",
-    "fetchedAt": 1796689329827
-  },
-  "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-97702476-1152x648-1796680783.jpg",
-    "fetchedAt": 1796689330325
-  },
-  "https://www.techmeme.com/261207/p59#a261207p59": {
-    "image": null,
-    "fetchedAt": 1796689330707
-  },
-  "https://www.techmeme.com/261207/p57#a261207p57": {
-    "image": null,
-    "fetchedAt": 1796689331069
-  },
-  "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-1024x648.jpg",
-    "fetchedAt": 1796689331488
-  },
   "https://www.techmeme.com/261208/p49#a261208p49": {
     "image": null,
     "fetchedAt": 1796768162524
@@ -978,5 +906,69 @@
   "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe": {
     "image": "https://media.thenextweb.com/2026/12/google-antigravity-mobile-app-two-phones-code-review.jpg",
     "fetchedAt": 1797883629804
+  },
+  "https://www.techmeme.com/261222/p24#a261222p24": {
+    "image": null,
+    "fetchedAt": 1797962044212
+  },
+  "https://thenextweb.com/news/ai-costs-negative-gross-margins-rogo-sierra-harvey-perplexity-bloomberg": {
+    "image": "https://media.thenextweb.com/2026/12/hand-stylus-falling-candlestick-chart-tablet.jpg",
+    "fetchedAt": 1797962044788
+  },
+  "https://thenextweb.com/news/quantum-systems-valuation-11bn-series-d-extension": {
+    "image": "https://media.thenextweb.com/2026/12/quantum-systems-future-is-unmanned-11-billion-graphic.jpg",
+    "fetchedAt": 1797962045295
+  },
+  "https://thenextweb.com/news/intel-crescent-island-china-ai-chips-bytedance-alibaba-tencent-reuters": {
+    "image": "https://media.thenextweb.com/2026/12/intel-logo-gitex-global-2026-dubai-1.jpg",
+    "fetchedAt": 1797962045792
+  },
+  "https://thenextweb.com/news/deepseek-hacking-benchmark-cyberwarbench-23-cents": {
+    "image": "https://media.thenextweb.com/2026/11/deepseek-app-new-chat-screen-smartphone-1920.jpg",
+    "fetchedAt": 1797962046300
+  },
+  "https://www.techmeme.com/261222/p29#a261222p29": {
+    "image": null,
+    "fetchedAt": 1797962046670
+  },
+  "https://www.techmeme.com/261222/p25#a261222p25": {
+    "image": null,
+    "fetchedAt": 1797962047038
+  },
+  "https://www.techmeme.com/261222/p23#a261222p23": {
+    "image": null,
+    "fetchedAt": 1797962047407
+  },
+  "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/": {
+    "image": "https://images.sifted.eu/cdn-cgi/image/width=2000,quality=75,fit=cover,format=auto/wp-content/uploads/2024/07/01170116/original-93EAEEDF-C7AA-44DC-B34A-5E8F85635F82-1-scaled-e1747141232347.jpeg",
+    "fetchedAt": 1797962049284
+  },
+  "https://thenextweb.com/news/slite-ai-agents-christophe-pasquier-interview": {
+    "image": "https://media.thenextweb.com/2026/12/christophe-pasquier-slite-ceo-portrait-blur.jpg",
+    "fetchedAt": 1797962049804
+  },
+  "https://thenextweb.com/news/xbox-live-outage-sign-in-syncing-error": {
+    "image": "https://media.thenextweb.com/2026/12/white-xbox-controller-mechanical-keyboard-wooden-desk.jpg",
+    "fetchedAt": 1797962050306
+  },
+  "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
+    "fetchedAt": 1797962050827
+  },
+  "https://www.techmeme.com/261222/p32#a261222p32": {
+    "image": null,
+    "fetchedAt": 1797962051194
+  },
+  "https://thenextweb.com/news/ftc-sues-roblox-baszucki-child-safety-coppa": {
+    "image": "https://media.thenextweb.com/2026/12/roblox-sign-up-page-laptop-screen.jpg",
+    "fetchedAt": 1797962051678
+  },
+  "https://www.techmeme.com/261222/p31#a261222p31": {
+    "image": null,
+    "fetchedAt": 1797962052044
+  },
+  "https://www.geekwire.com/2026/good-grief-a-real-starbucks-photo-of-snoopy-mugs-got-flagged-as-ai-and-the-trail-led-to-adobe/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/peanutsmerchfall2026-01587.jpg",
+    "fetchedAt": 1797962052461
   }
 }
