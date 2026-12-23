@@ -1,68 +1,4 @@
 {
-  "https://www.techmeme.com/261208/p49#a261208p49": {
-    "image": null,
-    "fetchedAt": 1796768162524
-  },
-  "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/": {
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/ChatGPT-Flow-3.png?resize=1200,677",
-    "fetchedAt": 1796768163011
-  },
-  "https://www.techmeme.com/261208/p47#a261208p47": {
-    "image": null,
-    "fetchedAt": 1796768163392
-  },
-  "https://www.techmeme.com/261208/p45#a261208p45": {
-    "image": null,
-    "fetchedAt": 1796768163777
-  },
-  "https://www.geekwire.com/2026/brex-acquires-seattle-ai-startup-logic-to-build-agents-for-finance-teams/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2024/11/founders-photo.png",
-    "fetchedAt": 1796768164217
-  },
-  "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/": {
-    "image": "https://content.sifted.eu/wp-content/uploads/2026/12/08153543/Screenshot-2026-12-08-at-15.35.27-1024x565.png",
-    "fetchedAt": 1796768166384
-  },
-  "https://www.theverge.com/tech/1052352/apple-robot-homeview": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268864_Smart_home_photos_HMCRAE99.jpg?quality=90&strip=all&crop=0%2C10.761835884455%2C100%2C78.47632823109&w=1200",
-    "fetchedAt": 1796768166875
-  },
-  "https://www.techmeme.com/261208/p48#a261208p48": {
-    "image": null,
-    "fetchedAt": 1796768167268
-  },
-  "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
-    "fetchedAt": 1796768167816
-  },
-  "https://www.techmeme.com/261208/p44#a261208p44": {
-    "image": null,
-    "fetchedAt": 1796768168194
-  },
-  "https://www.techmeme.com/261208/p51#a261208p51": {
-    "image": null,
-    "fetchedAt": 1796768168573
-  },
-  "https://www.techmeme.com/261208/p50#a261208p50": {
-    "image": null,
-    "fetchedAt": 1796768168951
-  },
-  "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1796768169343
-  },
-  "https://www.techmeme.com/261208/p46#a261208p46": {
-    "image": null,
-    "fetchedAt": 1796768169723
-  },
-  "https://thenextweb.com/news/when-both-sides-have-ai-financial-crime-prevention": {
-    "image": "https://media.thenextweb.com/2026/10/ai-chip-render-light-blue-background.jpg",
-    "fetchedAt": 1796768170222
-  },
-  "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25214654/DSCF6066_3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1796768170613
-  },
   "https://www.techmeme.com/261209/p46#a261209p46": {
     "image": null,
     "fetchedAt": 1796865602464
@@ -970,5 +906,69 @@
   "https://www.geekwire.com/2026/good-grief-a-real-starbucks-photo-of-snoopy-mugs-got-flagged-as-ai-and-the-trail-led-to-adobe/": {
     "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/peanutsmerchfall2026-01587.jpg",
     "fetchedAt": 1797962052461
+  },
+  "https://www.techmeme.com/261223/p26#a261223p26": {
+    "image": null,
+    "fetchedAt": 1798048022450
+  },
+  "https://www.geekwire.com/2026/seattle-startup-raises-2m-for-models-that-manage-stock-and-crypto-moves/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Nirav-Kamdar.jpg",
+    "fetchedAt": 1798048022908
+  },
+  "https://thenextweb.com/news/google-research-ai-agents-nmr-molecular-structures-gemini": {
+    "image": "https://media.thenextweb.com/2026/11/google-logo-neon-sign-office-wall-sydney.jpg",
+    "fetchedAt": 1798048023498
+  },
+  "https://www.techmeme.com/261223/p24#a261223p24": {
+    "image": null,
+    "fetchedAt": 1798048023874
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "fetchedAt": 1798048024341
+  },
+  "https://www.techmeme.com/261223/p23#a261223p23": {
+    "image": null,
+    "fetchedAt": 1798048024706
+  },
+  "https://www.techmeme.com/261223/p21#a261223p21": {
+    "image": null,
+    "fetchedAt": 1798048025069
+  },
+  "https://www.techmeme.com/261223/p19#a261223p19": {
+    "image": null,
+    "fetchedAt": 1798048025432
+  },
+  "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/": {
+    "image": "https://news.crunchbase.com/wp-content/uploads/charts.jpg",
+    "fetchedAt": 1798048025979
+  },
+  "https://www.techmeme.com/261223/p25#a261223p25": {
+    "image": null,
+    "fetchedAt": 1798048026341
+  },
+  "https://www.techmeme.com/261223/p27#a261223p27": {
+    "image": null,
+    "fetchedAt": 1798048026705
+  },
+  "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
+    "fetchedAt": 1798048027372
+  },
+  "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg",
+    "fetchedAt": 1798048027818
+  },
+  "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/samsung.jpg?quality=90&strip=all&crop=0,10.667430009877,100,78.665139980246",
+    "fetchedAt": 1798048028203
+  },
+  "https://thenextweb.com/news/cloudflare-autonomous-waf-beta-ai-agent-attack-campaigns": {
+    "image": "https://media.thenextweb.com/2026/12/glowing-shield-flame-icon-coloured-data-streams.jpg",
+    "fetchedAt": 1798048028775
+  },
+  "https://thenextweb.com/news/waymo-7000-robotaxis-15-us-cities-2026-review": {
+    "image": "https://media.thenextweb.com/2026/11/waymo-driver-sensor-dome-jaguar-i-pace-roof-street.jpg",
+    "fetchedAt": 1798048029622
   }
 }
