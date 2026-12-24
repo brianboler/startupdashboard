@@ -1,76 +1,4 @@
 {
-  "https://www.techmeme.com/261209/p46#a261209p46": {
-    "image": null,
-    "fetchedAt": 1796865602464
-  },
-  "https://www.techmeme.com/261209/p51#a261209p51": {
-    "image": null,
-    "fetchedAt": 1796865602827
-  },
-  "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/": {
-    "image": "https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg?resize=1200,725",
-    "fetchedAt": 1796865603298
-  },
-  "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/": {
-    "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675",
-    "fetchedAt": 1796865603710
-  },
-  "https://www.geekwire.com/2026/ai-house-to-cover-visa-legal-costs-upfront-so-immigrant-founders-can-quit-their-jobs-and-launch/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Sonu-Jacob-Priyanka1.jpg",
-    "fetchedAt": 1796865604126
-  },
-  "https://www.techmeme.com/261209/p45#a261209p45": {
-    "image": null,
-    "fetchedAt": 1796865604496
-  },
-  "https://thenextweb.com/news/meta-muse-ai-agent-messenger-facebook": {
-    "image": "https://media.thenextweb.com/2026/10/facebook-meta-3d-app-icons-grey-background.jpg",
-    "fetchedAt": 1796865605080
-  },
-  "https://thenextweb.com/news/bytedance-ceo-liang-rubo-seed-ai-lab-reshuffle": {
-    "image": "https://media.thenextweb.com/2026/10/bytedance-sign-office-building-facade.jpg",
-    "fetchedAt": 1796865605634
-  },
-  "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/": {
-    "image": "https://news.crunchbase.com/wp-content/uploads/Nuclear.jpeg",
-    "fetchedAt": 1796865606158
-  },
-  "https://thenextweb.com/news/google-deepmind-cancer-research-uk-ai-fellowship-glasgow": {
-    "image": "https://media.thenextweb.com/2026/12/cancer-research-uk-scotland-institute-sign-glasgow.jpg",
-    "fetchedAt": 1796865606708
-  },
-  "https://www.techmeme.com/261209/p54#a261209p54": {
-    "image": null,
-    "fetchedAt": 1796865607071
-  },
-  "https://www.techmeme.com/261209/p53#a261209p53": {
-    "image": null,
-    "fetchedAt": 1796865607433
-  },
-  "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_7576323f465966792d0fb021acf5a8a81a16e9f9.1920x1080.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-    "fetchedAt": 1796865607913
-  },
-  "https://www.techmeme.com/261209/p52#a261209p52": {
-    "image": null,
-    "fetchedAt": 1796865608277
-  },
-  "https://www.techmeme.com/261209/p50#a261209p50": {
-    "image": null,
-    "fetchedAt": 1796865608639
-  },
-  "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-    "fetchedAt": 1796865609022
-  },
-  "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/mars-odyssey-orbiter-pia04816.jpg",
-    "fetchedAt": 1796865609713
-  },
-  "https://www.techmeme.com/261209/p49#a261209p49": {
-    "image": null,
-    "fetchedAt": 1796865610128
-  },
   "https://www.techmeme.com/261210/p50#a261210p50": {
     "image": null,
     "fetchedAt": 1796962322129
@@ -970,5 +898,73 @@
   "https://thenextweb.com/news/waymo-7000-robotaxis-15-us-cities-2026-review": {
     "image": "https://media.thenextweb.com/2026/11/waymo-driver-sensor-dome-jaguar-i-pace-roof-street.jpg",
     "fetchedAt": 1798048029622
+  },
+  "https://thenextweb.com/news/renesas-atom-humanoid-robot-chips-mou": {
+    "image": "https://media.thenextweb.com/2026/12/processor-chip-held-by-tweezers.jpg",
+    "fetchedAt": 1798133766883
+  },
+  "https://www.techmeme.com/261224/p17#a261224p17": {
+    "image": null,
+    "fetchedAt": 1798133767290
+  },
+  "https://www.techmeme.com/261224/p15#a261224p15": {
+    "image": null,
+    "fetchedAt": 1798133767684
+  },
+  "https://www.techmeme.com/261224/p14#a261224p14": {
+    "image": null,
+    "fetchedAt": 1798133768048
+  },
+  "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda": {
+    "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
+    "fetchedAt": 1798133768592
+  },
+  "https://www.techmeme.com/261224/p19#a261224p19": {
+    "image": null,
+    "fetchedAt": 1798133768970
+  },
+  "https://thenextweb.com/news/google-ai-overviews-ads-intentional-discovery-gemini": {
+    "image": "https://media.thenextweb.com/2026/10/blurred-google-logo-neon-dark-background.jpg",
+    "fetchedAt": 1798133769455
+  },
+  "https://thenextweb.com/news/openai-capability-index-22-points-2026-altman-slowed": {
+    "image": "https://media.thenextweb.com/2026/11/openai-logo-phone-on-laptop-keyboard.jpg",
+    "fetchedAt": 1798133769958
+  },
+  "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing": {
+    "image": "https://media.thenextweb.com/2026/11/meta-logo-blue-infinity-symbol-computer-screen.jpg",
+    "fetchedAt": 1798133770442
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "fetchedAt": 1798133770945
+  },
+  "https://www.techmeme.com/261224/p20#a261224p20": {
+    "image": null,
+    "fetchedAt": 1798133771318
+  },
+  "https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects": {
+    "image": "https://media.thenextweb.com/2026/10/chatgpt-website-iphone-safari-dark-desk.jpg",
+    "fetchedAt": 1798133771807
+  },
+  "https://thenextweb.com/news/primax-foxconn-technology-restaurant-robot-japan-2027": {
+    "image": "https://media.thenextweb.com/2026/12/serving-robot-trays-library-meeting-room.jpg",
+    "fetchedAt": 1798133772297
+  },
+  "https://thenextweb.com/news/nissan-honda-merger-talks-reopen-toyota-hybrid": {
+    "image": "https://media.thenextweb.com/2026/12/nissan-headquarters-yokohama-tower.jpg",
+    "fetchedAt": 1798133772781
+  },
+  "https://thenextweb.com/news/doordash-instacart-deal-second-request-antitrust-review": {
+    "image": "https://media.thenextweb.com/2026/10/instacart-logo-smartphone-wooden-table.jpg",
+    "fetchedAt": 1798133773269
+  },
+  "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "fetchedAt": 1798133773687
+  },
+  "https://thenextweb.com/news/waymo-california-fine-minors-2-5-million-cpuc": {
+    "image": "https://media.thenextweb.com/2026/12/waymo-jaguar-i-pace-embarcadero-san-francisco.jpg",
+    "fetchedAt": 1798133774168
   }
 }
