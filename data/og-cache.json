@@ -1,76 +1,4 @@
 {
-  "https://www.techmeme.com/261210/p50#a261210p50": {
-    "image": null,
-    "fetchedAt": 1796962322129
-  },
-  "https://www.techmeme.com/261210/p49#a261210p49": {
-    "image": null,
-    "fetchedAt": 1796962322491
-  },
-  "https://www.techmeme.com/261210/p47#a261210p47": {
-    "image": null,
-    "fetchedAt": 1796962322852
-  },
-  "https://www.techmeme.com/261210/p52#a261210p52": {
-    "image": null,
-    "fetchedAt": 1796962323218
-  },
-  "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
-    "fetchedAt": 1796962323787
-  },
-  "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/": {
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/Raising-money.jpg?resize=1200,829",
-    "fetchedAt": 1796962324629
-  },
-  "https://thenextweb.com/news/aws-sagemaker-ai-glue-data-catalog-aws-context-agents": {
-    "image": "https://media.thenextweb.com/2026/11/aws-office-sign-houston-glass-building.jpg",
-    "fetchedAt": 1796962325670
-  },
-  "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
-    "fetchedAt": 1796962326070
-  },
-  "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/": {
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
-    "fetchedAt": 1796962326488
-  },
-  "https://sifted.eu/articles/black-forest-labs-acquires-eth-spinout-mimic-robotics-to-bolster-its-physical-ai-bet/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=800,quality=75,fit=cover,format=auto/wp-content/uploads/2025/10/31161635/mimics-Humanoid-Robot-Hands-Learn-from-Human-Action.jpg",
-    "fetchedAt": 1796962329011
-  },
-  "https://www.techmeme.com/261210/p56#a261210p56": {
-    "image": null,
-    "fetchedAt": 1796962329406
-  },
-  "https://www.geekwire.com/2026/mission-accomplished-portal-space-systems-starburst-1-space-vehicle-executes-first-orbital-maneuver/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/starburst.jpg",
-    "fetchedAt": 1796962329847
-  },
-  "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_V1kBCc0VT6.jpg?quality=90&strip=all&crop=0,3.5755524271998,100,92.8488951456",
-    "fetchedAt": 1796962330366
-  },
-  "https://www.techmeme.com/261210/p55#a261210p55": {
-    "image": null,
-    "fetchedAt": 1796962330731
-  },
-  "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/FalloutS2FLimage3_3000.jpg?quality=90&strip=all&crop=10.049166666667%2C0%2C79.901666666667%2C100&w=1200",
-    "fetchedAt": 1796962331127
-  },
-  "https://www.techmeme.com/261210/p54#a261210p54": {
-    "image": null,
-    "fetchedAt": 1796962331501
-  },
-  "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_58049.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-    "fetchedAt": 1796962331902
-  },
-  "https://www.techmeme.com/261210/p53#a261210p53": {
-    "image": null,
-    "fetchedAt": 1796962332269
-  },
   "https://sifted.eu/articles/graphcore-nigel-toon-founder-new-startup/": {
     "image": "https://images.sifted.eu/cdn-cgi/image/width=1390,quality=75,fit=cover,format=auto/wp-content/uploads/2019/10/15234706/Nigel-Toon-CEO-of-Graphcore.jpg",
     "fetchedAt": 1797048004218
@@ -966,5 +894,61 @@
   "https://thenextweb.com/news/waymo-california-fine-minors-2-5-million-cpuc": {
     "image": "https://media.thenextweb.com/2026/12/waymo-jaguar-i-pace-embarcadero-san-francisco.jpg",
     "fetchedAt": 1798133774168
+  },
+  "https://www.techmeme.com/261225/p10#a261225p10": {
+    "image": null,
+    "fetchedAt": 1798219921962
+  },
+  "https://www.techmeme.com/261225/p6#a261225p6": {
+    "image": null,
+    "fetchedAt": 1798219922321
+  },
+  "https://thenextweb.com/news/anthropic-backed-ai-consultancy-resonance-20m-uk-filings": {
+    "image": "https://media.thenextweb.com/2026/12/accenture-office-buenos-aires-glass-facade-dusk.jpg",
+    "fetchedAt": 1798219922904
+  },
+  "https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus": {
+    "image": "https://media.thenextweb.com/2026/11/industrial-robot-arms-orange-assembly-line-factory.jpg",
+    "fetchedAt": 1798219923414
+  },
+  "https://www.techmeme.com/261225/p11#a261225p11": {
+    "image": null,
+    "fetchedAt": 1798219923774
+  },
+  "https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl": {
+    "image": "https://media.thenextweb.com/2026/10/php2shell-dual-monitors-php-code-mac-studio-desk.jpg",
+    "fetchedAt": 1798219924272
+  },
+  "https://thenextweb.com/news/wu-yonghui-leaves-bytedance-seed-ai-google-deepmind": {
+    "image": "https://media.thenextweb.com/2026/10/bytedance-sign-office-building-facade.jpg",
+    "fetchedAt": 1798219924771
+  },
+  "https://www.techmeme.com/261225/p9#a261225p9": {
+    "image": null,
+    "fetchedAt": 1798219925140
+  },
+  "https://www.techmeme.com/261225/p7#a261225p7": {
+    "image": null,
+    "fetchedAt": 1798219925497
+  },
+  "https://www.geekwire.com/2026/biotech-company-leonabio-swaps-ceos-and-raises-81m-ahead-of-key-breast-cancer-trial-results/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/leona-2.png",
+    "fetchedAt": 1798219925911
+  },
+  "https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch": {
+    "image": "https://media.thenextweb.com/2026/10/server-rack-patch-cables-green-light.jpg",
+    "fetchedAt": 1798219926407
+  },
+  "https://thenextweb.com/news/ubuntu-anacron-backdoor-google-debian-linux": {
+    "image": "https://media.thenextweb.com/2026/11/laptop-code-editor-fairy-lights-desk-night.jpg",
+    "fetchedAt": 1798219926916
+  },
+  "https://thenextweb.com/news/bangladesh-banks-cyberattacks-online-services-bank-of-india": {
+    "image": "https://media.thenextweb.com/2026/12/united-commercial-bank-atm-booth-dhaka.jpg",
+    "fetchedAt": 1798219927397
+  },
+  "https://thenextweb.com/news/king-charles-pope-leo-ai-christmas-messages": {
+    "image": "https://media.thenextweb.com/2026/12/king-charles-pope-leo-queen-camilla-vatican-state-visit.jpg",
+    "fetchedAt": 1798219927877
   }
 }
