@@ -1,68 +1,4 @@
 {
-  "https://sifted.eu/articles/graphcore-nigel-toon-founder-new-startup/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=1390,quality=75,fit=cover,format=auto/wp-content/uploads/2019/10/15234706/Nigel-Toon-CEO-of-Graphcore.jpg",
-    "fetchedAt": 1797048004218
-  },
-  "https://www.geekwire.com/2026/former-nvidia-robotics-leaders-raise-12m-for-ai-that-learns-electronics-assembly-from-a-single-demo/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/reflection-robotics-founders.jpg",
-    "fetchedAt": 1797048004671
-  },
-  "https://www.techmeme.com/261211/p42#a261211p42": {
-    "image": null,
-    "fetchedAt": 1797048005066
-  },
-  "https://www.techmeme.com/261211/p38#a261211p38": {
-    "image": null,
-    "fetchedAt": 1797048005441
-  },
-  "https://www.techmeme.com/261211/p33#a261211p33": {
-    "image": null,
-    "fetchedAt": 1797048005815
-  },
-  "https://thenextweb.com/news/databricks-instructed-retriever-2-search-model-genie-agents": {
-    "image": "https://media.thenextweb.com/2026/11/databricks-data-ai-company-banner-cannes-lions-2026.jpg",
-    "fetchedAt": 1797048006342
-  },
-  "https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/": {
-    "image": "https://news.crunchbase.com/wp-content/uploads/chasing-money.jpg",
-    "fetchedAt": 1797048006844
-  },
-  "https://www.geekwire.com/2026/tech-moves-impinj-names-coo-microsoft-leader-returns-seekout-ceo-departs-for-unify/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Aileen-Ryan.jpg",
-    "fetchedAt": 1797048007272
-  },
-  "https://www.techmeme.com/261211/p36#a261211p36": {
-    "image": null,
-    "fetchedAt": 1797048007637
-  },
-  "https://www.techmeme.com/261211/p34#a261211p34": {
-    "image": null,
-    "fetchedAt": 1797048008010
-  },
-  "https://www.techmeme.com/261211/p41#a261211p41": {
-    "image": null,
-    "fetchedAt": 1797048008377
-  },
-  "https://www.techmeme.com/261211/p40#a261211p40": {
-    "image": null,
-    "fetchedAt": 1797048008742
-  },
-  "https://www.techmeme.com/261211/p39#a261211p39": {
-    "image": null,
-    "fetchedAt": 1797048009131
-  },
-  "https://www.techmeme.com/261211/p37#a261211p37": {
-    "image": null,
-    "fetchedAt": 1797048009495
-  },
-  "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=6.4924942016602%2C15.469156959248%2C86.228123474121%2C73.518077575083&w=1200",
-    "fetchedAt": 1797048010013
-  },
-  "https://www.techmeme.com/261211/p35#a261211p35": {
-    "image": null,
-    "fetchedAt": 1797048010378
-  },
   "https://www.techmeme.com/261212/p16#a261212p16": {
     "image": null,
     "fetchedAt": 1797129422477
@@ -950,5 +886,65 @@
   "https://thenextweb.com/news/king-charles-pope-leo-ai-christmas-messages": {
     "image": "https://media.thenextweb.com/2026/12/king-charles-pope-leo-queen-camilla-vatican-state-visit.jpg",
     "fetchedAt": 1798219927877
+  },
+  "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft": {
+    "image": "https://media.thenextweb.com/2026/10/amazon-logo-smartphone-wooden-table-1.jpg",
+    "fetchedAt": 1798303742189
+  },
+  "https://www.techmeme.com/261226/p7#a261226p7": {
+    "image": null,
+    "fetchedAt": 1798303742583
+  },
+  "https://www.techmeme.com/261226/p1#a261226p1": {
+    "image": null,
+    "fetchedAt": 1798303742960
+  },
+  "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/": {
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+    "fetchedAt": 1798303743383
+  },
+  "https://thenextweb.com/news/china-ai-training-data-rules-draft": {
+    "image": "https://media.thenextweb.com/2026/12/beijing-skyline-business-district-sunset.jpg",
+    "fetchedAt": 1798303743871
+  },
+  "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/": {
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+    "fetchedAt": 1798303744272
+  },
+  "https://www.techmeme.com/261226/p6#a261226p6": {
+    "image": null,
+    "fetchedAt": 1798303744657
+  },
+  "https://www.techmeme.com/261226/p3#a261226p3": {
+    "image": null,
+    "fetchedAt": 1798303745048
+  },
+  "https://www.techmeme.com/261225/p16#a261225p16": {
+    "image": null,
+    "fetchedAt": 1798303745411
+  },
+  "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna": {
+    "image": "https://futurism.com/wp-content/uploads/2026/12/story-openai-going-rogue-daughter-bologna.jpg?w=1200",
+    "fetchedAt": 1798303745867
+  },
+  "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals": {
+    "image": "https://media.thenextweb.com/2026/12/orlando-health-bayfront-hospital-west-entrance-florida.jpg",
+    "fetchedAt": 1798303746358
+  },
+  "https://thenextweb.com/news/musk-panetta-traitor-starlink-ukraine-investigation": {
+    "image": "https://media.thenextweb.com/2026/10/elon-musk-vivatech-2023-steepled-hands-black-background.jpg",
+    "fetchedAt": 1798303746856
+  },
+  "https://thenextweb.com/news/konecta-debt-deal-founders-icg-call-centre-ai": {
+    "image": "https://media.thenextweb.com/2026/12/konecta-logo-white-on-blue.jpg",
+    "fetchedAt": 1798303747344
+  },
+  "https://thenextweb.com/news/supre-card-skimmer-32462-customers-fake-checkout": {
+    "image": "https://media.thenextweb.com/2026/12/hand-holding-card-laptop-online-shopping-cart.jpg",
+    "fetchedAt": 1798303747835
+  },
+  "https://thenextweb.com/news/us-house-ai-written-bills-drafting-staff-axios": {
+    "image": "https://media.thenextweb.com/2026/12/us-capitol-washington-dc-west-front-plaza.jpg",
+    "fetchedAt": 1798303748318
   }
 }
