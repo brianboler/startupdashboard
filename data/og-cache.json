@@ -1,64 +1,4 @@
 {
-  "https://www.techmeme.com/261213/p19#a261213p19": {
-    "image": null,
-    "fetchedAt": 1797214982604
-  },
-  "https://www.techmeme.com/261213/p14#a261213p14": {
-    "image": null,
-    "fetchedAt": 1797214982969
-  },
-  "https://www.geekwire.com/2026/as-ai-changes-jobs-microsoft-sees-a-cautionary-tale-in-a-legendary-tech-industry-flameout/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/microsoft-shareholder-meeting-2026-qa.jpg",
-    "fetchedAt": 1797214983466
-  },
-  "https://www.techmeme.com/261213/p21#a261213p21": {
-    "image": null,
-    "fetchedAt": 1797214983847
-  },
-  "https://thenextweb.com/news/daniela-amodei-anthropic-doom-fears-huang-export-controls-podcast": {
-    "image": "https://media.thenextweb.com/2026/10/daniela-amodei-anthropic-president-press-kit.jpg",
-    "fetchedAt": 1797214984459
-  },
-  "https://www.techmeme.com/261213/p17#a261213p17": {
-    "image": null,
-    "fetchedAt": 1797214984826
-  },
-  "https://www.techmeme.com/261213/p16#a261213p16": {
-    "image": null,
-    "fetchedAt": 1797214985191
-  },
-  "https://www.techmeme.com/261213/p15#a261213p15": {
-    "image": null,
-    "fetchedAt": 1797214985557
-  },
-  "https://www.geekwire.com/2026/the-feds-went-after-nintendos-lockout-chip-and-the-chip-won/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/nintendo-1989-headlines.jpg",
-    "fetchedAt": 1797214985957
-  },
-  "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/": {
-    "image": null,
-    "fetchedAt": 1797214986390
-  },
-  "https://www.techmeme.com/261213/p23#a261213p23": {
-    "image": null,
-    "fetchedAt": 1797214986773
-  },
-  "https://www.techmeme.com/261213/p22#a261213p22": {
-    "image": null,
-    "fetchedAt": 1797214987139
-  },
-  "https://www.techmeme.com/261213/p20#a261213p20": {
-    "image": null,
-    "fetchedAt": 1797214987503
-  },
-  "https://www.techmeme.com/261213/p18#a261213p18": {
-    "image": null,
-    "fetchedAt": 1797214987881
-  },
-  "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Justice-X-Grand-Theft-Auto-6-art.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C82.450426680958&w=1200",
-    "fetchedAt": 1797214988371
-  },
   "https://www.techmeme.com/261215/p6#a261215p6": {
     "image": null,
     "fetchedAt": 1797322801928
@@ -934,5 +874,69 @@
   "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit": {
     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
     "fetchedAt": 1798391948704
+  },
+  "https://www.techmeme.com/261228/p14#a261228p14": {
+    "image": null,
+    "fetchedAt": 1798493102233
+  },
+  "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/": {
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
+    "fetchedAt": 1798493102695
+  },
+  "https://www.geekwire.com/2026/satya-nadellas-unease-about-ai-microsoft-ceo-openly-wonders-if-people-will-be-better-off/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/nadella-ignite-2026.jpg",
+    "fetchedAt": 1798493103137
+  },
+  "https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning": {
+    "image": "https://media.thenextweb.com/2026/10/meta-logo-terracotta-tile-wall-arch.jpg",
+    "fetchedAt": 1798493103743
+  },
+  "https://www.techmeme.com/261228/p16#a261228p16": {
+    "image": null,
+    "fetchedAt": 1798493104116
+  },
+  "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/": {
+    "image": "https://news.crunchbase.com/wp-content/uploads/generic-money.jpg",
+    "fetchedAt": 1798493104670
+  },
+  "https://thenextweb.com/news/reflection-ai-beam-inference-four-b300-gpus": {
+    "image": "https://media.thenextweb.com/2026/12/colourful-code-on-dark-screen-close-up.jpg",
+    "fetchedAt": 1798493105252
+  },
+  "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities": {
+    "image": "https://media.thenextweb.com/2026/10/amazon-kindle-back-logo-dark-desk.jpg",
+    "fetchedAt": 1798493105831
+  },
+  "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview": {
+    "image": "https://media.thenextweb.com/2026/11/aws-office-sign-houston-glass-building.jpg",
+    "fetchedAt": 1798493106384
+  },
+  "https://thenextweb.com/news/rysen-robotics-dexterous-robotic-hand-ces-2027-apex-hand": {
+    "image": "https://media.thenextweb.com/2026/12/robotic-hand-holding-water-bottles-test-rig.jpg",
+    "fetchedAt": 1798493106944
+  },
+  "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg",
+    "fetchedAt": 1798493107520
+  },
+  "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode": {
+    "image": "https://media.thenextweb.com/2026/10/openai-logo-on-monitor-blue-wall.jpg",
+    "fetchedAt": 1798493108080
+  },
+  "https://www.techmeme.com/261228/p21#a261228p21": {
+    "image": null,
+    "fetchedAt": 1798493108469
+  },
+  "https://thenextweb.com/news/indramind-acquires-graphext-assets-agentic-ai-analytics": {
+    "image": "https://media.thenextweb.com/2026/11/ai-chip-circuit-board-concept.jpg",
+    "fetchedAt": 1798493109032
+  },
+  "https://thenextweb.com/news/higgsfield-meta-muse-video-2-ai-video-native-audio": {
+    "image": "https://media.thenextweb.com/2026/10/ai-text-inside-open-human-head-3d-render.jpg",
+    "fetchedAt": 1798493109606
+  },
+  "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
+    "fetchedAt": 1798493110031
   }
 }
