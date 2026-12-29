@@ -1,52 +1,4 @@
 {
-  "https://www.techmeme.com/261215/p6#a261215p6": {
-    "image": null,
-    "fetchedAt": 1797322801928
-  },
-  "https://www.techmeme.com/261215/p2#a261215p2": {
-    "image": null,
-    "fetchedAt": 1797322802297
-  },
-  "https://www.techmeme.com/261215/p7#a261215p7": {
-    "image": null,
-    "fetchedAt": 1797322802669
-  },
-  "https://www.techmeme.com/261215/p4#a261215p4": {
-    "image": null,
-    "fetchedAt": 1797322803038
-  },
-  "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2301906289.jpg?quality=90&strip=all&crop=0%2C5.2063996553462%2C100%2C78.524215886627&w=1200",
-    "fetchedAt": 1797322803629
-  },
-  "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/": {
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450",
-    "fetchedAt": 1797322804071
-  },
-  "https://www.techmeme.com/261215/p5#a261215p5": {
-    "image": null,
-    "fetchedAt": 1797322804442
-  },
-  "https://www.techmeme.com/261215/p3#a261215p3": {
-    "image": null,
-    "fetchedAt": 1797322804810
-  },
-  "https://www.techmeme.com/261215/p1#a261215p1": {
-    "image": null,
-    "fetchedAt": 1797322805172
-  },
-  "https://sifted.eu/articles/future-50-europe-2026-investors/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=2048,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/14175513/Speedinvest-Team-scaled.jpg",
-    "fetchedAt": 1797322808824
-  },
-  "https://thenextweb.com/news/360learning-acquires-simbel-training-management": {
-    "image": "https://media.thenextweb.com/2026/12/loic-jourdain-charles-gras-benjamin-marchal.jpg",
-    "fetchedAt": 1797322809330
-  },
-  "https://sifted.eu/articles/europes-most-wanted-50-q4/": {
-    "image": "https://images.sifted.eu/cdn-cgi/image/width=1283,quality=75,fit=cover,format=auto/wp-content/uploads/2026/12/14214034/Mensch.jpg",
-    "fetchedAt": 1797322810541
-  },
   "https://www.techmeme.com/261215/p54#a261215p54": {
     "image": null,
     "fetchedAt": 1797397142023
@@ -938,5 +890,69 @@
   "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/": {
     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
     "fetchedAt": 1798493110031
+  },
+  "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/": {
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
+    "fetchedAt": 1798569027959
+  },
+  "https://www.techmeme.com/261229/p7#a261229p7": {
+    "image": null,
+    "fetchedAt": 1798569028349
+  },
+  "https://thenextweb.com/news/wand-ai-acquires-quantillium-financial-data-ai-agents": {
+    "image": "https://media.thenextweb.com/2026/11/blue-ai-letters-blurred-textured-background.jpg",
+    "fetchedAt": 1798569028893
+  },
+  "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks": {
+    "image": "https://media.thenextweb.com/2026/12/aws-logo-gitex-global-2026-dubai-1.jpg",
+    "fetchedAt": 1798569029426
+  },
+  "https://www.techmeme.com/261229/p14#a261229p14": {
+    "image": null,
+    "fetchedAt": 1798569029797
+  },
+  "https://www.techmeme.com/261229/p13#a261229p13": {
+    "image": null,
+    "fetchedAt": 1798569030163
+  },
+  "https://www.techmeme.com/261229/p11#a261229p11": {
+    "image": null,
+    "fetchedAt": 1798569030537
+  },
+  "https://www.techmeme.com/261229/p10#a261229p10": {
+    "image": null,
+    "fetchedAt": 1798569030904
+  },
+  "https://thenextweb.com/news/tipsy-chat-valuation-1b-ai-companion-app-apple-removed": {
+    "image": "https://media.thenextweb.com/2026/11/apple-logo-glass-store-facade-dusk-silhouettes.jpg",
+    "fetchedAt": 1798569031406
+  },
+  "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/": {
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+    "fetchedAt": 1798569031832
+  },
+  "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/": {
+    "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/eggdrop1-1152x648-1748090954.jpg",
+    "fetchedAt": 1798569032392
+  },
+  "https://thenextweb.com/news/south-korea-humanoid-robot-safety-guide-no-fences": {
+    "image": "https://media.thenextweb.com/2026/10/humanoid-robot-packing-box-formic-factory-cell.jpg",
+    "fetchedAt": 1798569032890
+  },
+  "https://thenextweb.com/news/spacex-lunarlink-moon-satellite-network-605-fcc": {
+    "image": "https://media.thenextweb.com/2026/12/earth-setting-behind-moon-artemis-ii.jpg",
+    "fetchedAt": 1798569033391
+  },
+  "https://thenextweb.com/news/qemu-flaw-netcup-contabo-restart-virtual-servers": {
+    "image": "https://media.thenextweb.com/2026/10/server-rack-patch-cables-green-light.jpg",
+    "fetchedAt": 1798569033887
+  },
+  "https://thenextweb.com/news/tiktok-settlement-300m-commerce-department-wire-senators-lutnick": {
+    "image": "https://media.thenextweb.com/2026/12/howard-lutnick-speaking-roundtable-usda-2026.jpg",
+    "fetchedAt": 1798569034382
+  },
+  "https://www.techmeme.com/261229/p12#a261229p12": {
+    "image": null,
+    "fetchedAt": 1798569034763
   }
 }
