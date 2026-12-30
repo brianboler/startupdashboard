@@ -1,60 +1,4 @@
 {
-  "https://www.techmeme.com/261215/p54#a261215p54": {
-    "image": null,
-    "fetchedAt": 1797397142023
-  },
-  "https://www.techmeme.com/261215/p56#a261215p56": {
-    "image": null,
-    "fetchedAt": 1797397142387
-  },
-  "https://www.techmeme.com/261215/p55#a261215p55": {
-    "image": null,
-    "fetchedAt": 1797397142761
-  },
-  "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/": {
-    "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701",
-    "fetchedAt": 1797397143223
-  },
-  "https://thenextweb.com/news/goodfire-200m-series-c-2-1b-valuation-interpretability": {
-    "image": "https://media.thenextweb.com/2026/10/ai-orange-neon-sign-dark-circuit-wall.jpg",
-    "fetchedAt": 1797397144215
-  },
-  "https://thenextweb.com/news/ibm-research-nvidia-kumo-missing-data-rad-tfm": {
-    "image": "https://media.thenextweb.com/2026/12/ibm-logo-black-mainframe-panel-close-up.jpg",
-    "fetchedAt": 1797397144733
-  },
-  "https://news.crunchbase.com/public/ipo/top-2026-listings-spacex-anthropic-ant-spcx-nasdaq/": {
-    "image": "https://news.crunchbase.com/wp-content/uploads/Halftime-IPO-1.jpg",
-    "fetchedAt": 1797397145249
-  },
-  "https://www.techmeme.com/261215/p58#a261215p58": {
-    "image": null,
-    "fetchedAt": 1797397145620
-  },
-  "https://www.techmeme.com/261215/p53#a261215p53": {
-    "image": null,
-    "fetchedAt": 1797397145990
-  },
-  "https://www.techmeme.com/261215/p52#a261215p52": {
-    "image": null,
-    "fetchedAt": 1797397146357
-  },
-  "https://www.techmeme.com/261215/p57#a261215p57": {
-    "image": null,
-    "fetchedAt": 1797397146720
-  },
-  "https://www.techmeme.com/261215/p51#a261215p51": {
-    "image": null,
-    "fetchedAt": 1797397147084
-  },
-  "https://www.techmeme.com/261215/p50#a261215p50": {
-    "image": null,
-    "fetchedAt": 1797397147446
-  },
-  "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1797397148003
-  },
   "https://www.techmeme.com/261216/p61#a261216p61": {
     "image": null,
     "fetchedAt": 1797451922374
@@ -954,5 +898,77 @@
   "https://www.techmeme.com/261229/p12#a261229p12": {
     "image": null,
     "fetchedAt": 1798569034763
+  },
+  "https://www.techmeme.com/261230/p26#a261230p26": {
+    "image": null,
+    "fetchedAt": 1798659902251
+  },
+  "https://news.crunchbase.com/venture/billion-dollar-startup-acquisitions-surge-as-ai-biotech-boom-2026-data/": {
+    "image": "https://news.crunchbase.com/wp-content/uploads/MA_blender.jpg",
+    "fetchedAt": 1798659902795
+  },
+  "https://thenextweb.com/news/sunflower-clinic-alcohol-medication-ai-sponsor": {
+    "image": "https://media.thenextweb.com/2026/12/doctor-hand-laptop-stethoscope-desk.jpg",
+    "fetchedAt": 1798659903511
+  },
+  "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/": {
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+    "fetchedAt": 1798659904027
+  },
+  "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "fetchedAt": 1798659904535
+  },
+  "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+    "fetchedAt": 1798659904937
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+    "fetchedAt": 1798659905320
+  },
+  "https://www.geekwire.com/2026/the-year-in-amazon-new-highs-record-layoffs-and-a-220-billion-spending-spree/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/andy-jassy-amazon-2025-crop.jpg",
+    "fetchedAt": 1798659905754
+  },
+  "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html": {
+    "image": null,
+    "fetchedAt": 1798659906289
+  },
+  "https://thenextweb.com/news/d-link-ai-data-centre-switches": {
+    "image": "https://media.thenextweb.com/2026/12/fibre-optic-cables-network-rack.jpg",
+    "fetchedAt": 1798659906799
+  },
+  "https://www.techmeme.com/261230/p29#a261230p29": {
+    "image": null,
+    "fetchedAt": 1798659907223
+  },
+  "https://www.theverge.com/news/1063637/death-bets-prediction-market-law": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "fetchedAt": 1798659907615
+  },
+  "https://www.geekwire.com/2026/whats-that-solar-farm-worth-this-startup-is-building-a-zillow-for-clean-energy/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Buckstop-team-1260x713.png",
+    "fetchedAt": 1798659908223
+  },
+  "https://thenextweb.com/news/translated-taus-ai-translation-data": {
+    "image": "https://media.thenextweb.com/2026/12/translated-taus-logos-blue-dots.jpg",
+    "fetchedAt": 1798659908749
+  },
+  "https://www.geekwire.com/2026/is-it-art-uw-researchers-used-ai-to-map-seattles-murals-sculptures-and-tagged-trash-cans/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/artscape.png",
+    "fetchedAt": 1798659909210
+  },
+  "https://thenextweb.com/news/sharon-ai-330m-albury-data-centre": {
+    "image": "https://media.thenextweb.com/2026/10/ai-chip-brain-inside-light-bulb-purple-background.jpg",
+    "fetchedAt": 1798659909720
+  },
+  "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers": {
+    "image": "https://media.thenextweb.com/2026/10/anthropic-sign-office-building-entrance.jpg",
+    "fetchedAt": 1798659910241
+  },
+  "https://thenextweb.com/news/roll-call-iphone-attack-code-darksword-2000-websites": {
+    "image": "https://media.thenextweb.com/2026/10/app-store-icon-iphone-home-screen-close-up.jpg",
+    "fetchedAt": 1798659910744
   }
 }
