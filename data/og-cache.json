@@ -1,56 +1,4 @@
 {
-  "https://www.techmeme.com/261218/p19#a261218p19": {
-    "image": null,
-    "fetchedAt": 1797612002263
-  },
-  "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/": {
-    "image": "https://news.crunchbase.com/wp-content/uploads/piggybank-seesaw.jpg",
-    "fetchedAt": 1797612002849
-  },
-  "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
-    "fetchedAt": 1797612003424
-  },
-  "https://www.techmeme.com/261218/p20#a261218p20": {
-    "image": null,
-    "fetchedAt": 1797612003808
-  },
-  "https://www.geekwire.com/2026/robotic-barista-maker-artly-raises-8-8m-to-sell-the-ai-that-trains-its-coffee-robots/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2022/10/20221006_GeekWire_Summit_349.jpg",
-    "fetchedAt": 1797612004250
-  },
-  "https://www.techmeme.com/261218/p11#a261218p11": {
-    "image": null,
-    "fetchedAt": 1797612004623
-  },
-  "https://www.techmeme.com/261218/p18#a261218p18": {
-    "image": null,
-    "fetchedAt": 1797612004998
-  },
-  "https://thenextweb.com/news/crux-series-c-100m-clean-energy-financing-ai": {
-    "image": "https://media.thenextweb.com/2026/12/crux-founders-alfred-johnson-allen-kramer.jpg",
-    "fetchedAt": 1797612005545
-  },
-  "https://www.geekwire.com/2026/former-spacex-welder-raises-4-5m-to-automate-fluid-line-manufacturing-for-rockets-reactors-and-data-centers/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/autofac-dd6bf025-40e6-4f31-acd0-4519a48e8bd2.jpeg",
-    "fetchedAt": 1797612005943
-  },
-  "https://thenextweb.com/news/lionsbot-series-b2-84-4m-freudenberg-cleaning-robots": {
-    "image": "https://media.thenextweb.com/2026/12/lionsbot-cleaning-robots-humanoid-lineup.jpg",
-    "fetchedAt": 1797612006428
-  },
-  "https://www.techmeme.com/261218/p17#a261218p17": {
-    "image": null,
-    "fetchedAt": 1797612006802
-  },
-  "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Galaxy-Z8-1-1152x648.jpg",
-    "fetchedAt": 1797612007242
-  },
-  "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj": {
-    "image": "https://media.thenextweb.com/2026/12/atm-sign-lit-at-night-dark-street.jpg",
-    "fetchedAt": 1797612007726
-  },
   "https://www.techmeme.com/261219/p4#a261219p4": {
     "image": null,
     "fetchedAt": 1797695042774
@@ -902,5 +850,69 @@
   "https://thenextweb.com/news/data-centre-power-deals-xcel-nrg-unnamed-hyperscaler": {
     "image": "https://media.thenextweb.com/2026/11/electricity-substation-insulators-dusk.jpg",
     "fetchedAt": 1798741632412
+  },
+  "https://www.techmeme.com/270101/p11#a270101p11": {
+    "image": null,
+    "fetchedAt": 1798829222217
+  },
+  "https://www.techmeme.com/270101/p10#a270101p10": {
+    "image": null,
+    "fetchedAt": 1798829222587
+  },
+  "https://www.techmeme.com/270101/p4#a270101p4": {
+    "image": null,
+    "fetchedAt": 1798829222971
+  },
+  "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike": {
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0%2C10.731298651824%2C100%2C78.537402696352&w=1200",
+    "fetchedAt": 1798829223514
+  },
+  "https://www.techmeme.com/270101/p9#a270101p9": {
+    "image": null,
+    "fetchedAt": 1798829223895
+  },
+  "https://thenextweb.com/news/tesla-optimus-gen-3-robots-football-video": {
+    "image": "https://media.thenextweb.com/2027/01/two-tesla-optimus-robots-display-white-brick-wall.jpg",
+    "fetchedAt": 1798829224475
+  },
+  "https://www.techmeme.com/270101/p7#a270101p7": {
+    "image": null,
+    "fetchedAt": 1798829224846
+  },
+  "https://www.techmeme.com/270101/p6#a270101p6": {
+    "image": null,
+    "fetchedAt": 1798829225228
+  },
+  "https://www.geekwire.com/2026/the-year-in-startups-billions-for-rockets-and-ai-a-rush-of-early-exits-and-some-big-name-shutdowns/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/startups-2026-composite.jpg",
+    "fetchedAt": 1798829225671
+  },
+  "https://thenextweb.com/news/tensor-geometry-openai-ai-new-maths-theory": {
+    "image": "https://media.thenextweb.com/2027/01/student-writing-equations-blackboard-ecole-polytechnique.jpg",
+    "fetchedAt": 1798829226199
+  },
+  "https://thenextweb.com/news/colorado-ai-law-automated-decisions-human-review": {
+    "image": "https://media.thenextweb.com/2027/01/colorado-state-capitol-gold-dome-denver-2026.jpg",
+    "fetchedAt": 1798829226720
+  },
+  "https://thenextweb.com/news/apache-breach-syncope-demo-admin-login": {
+    "image": "https://media.thenextweb.com/2027/01/server-racks-blue-red-lights-noirlab-tucson.jpg",
+    "fetchedAt": 1798829227239
+  },
+  "https://thenextweb.com/news/jeffries-ai-pause-house-speaker-ft": {
+    "image": "https://media.thenextweb.com/2027/01/hakeem-jeffries-greets-audience-washington-2025.jpg",
+    "fetchedAt": 1798829227754
+  },
+  "https://thenextweb.com/news/patagonia-ai-data-centres-kris-tompkins-national-parks": {
+    "image": "https://media.thenextweb.com/2027/01/patagonia-national-park-chile-valle-hermoso-autumn.jpg",
+    "fetchedAt": 1798829228265
+  },
+  "https://thenextweb.com/news/us-data-centre-builders-offer-residents-cash-towns-push-back": {
+    "image": "https://media.thenextweb.com/2027/01/aerial-data-centres-loudoun-county-virginia.jpg",
+    "fetchedAt": 1798829228793
+  },
+  "https://thenextweb.com/news/musk-grok-5-not-nerfed-ai-research-rules-ban-rivals": {
+    "image": "https://media.thenextweb.com/2026/10/grok-logo-smartphone-laptop-keyboard.jpg",
+    "fetchedAt": 1798829229314
   }
 }
