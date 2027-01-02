@@ -1,76 +1,4 @@
 {
-  "https://www.techmeme.com/261219/p4#a261219p4": {
-    "image": null,
-    "fetchedAt": 1797695042774
-  },
-  "https://www.techmeme.com/261219/p5#a261219p5": {
-    "image": null,
-    "fetchedAt": 1797695043137
-  },
-  "https://www.techmeme.com/261219/p3#a261219p3": {
-    "image": null,
-    "fetchedAt": 1797695043499
-  },
-  "https://thenextweb.com/news/ai2-olmo-google-cloud-tpu-next-open-model-preview": {
-    "image": "https://media.thenextweb.com/2026/11/blue-ai-letters-blurred-textured-background.jpg",
-    "fetchedAt": 1797695044115
-  },
-  "https://www.techmeme.com/261219/p2#a261219p2": {
-    "image": null,
-    "fetchedAt": 1797695044493
-  },
-  "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
-    "fetchedAt": 1797695045083
-  },
-  "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking": {
-    "image": "https://media.thenextweb.com/2026/12/microsoft-stand-gitex-global-2026-dubai.jpg",
-    "fetchedAt": 1797695045634
-  },
-  "https://www.geekwire.com/2026/not-just-ai-holdouts-why-some-of-microsofts-true-believers-are-taking-the-buyout/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/microsoft-redmond-campus-walkway-145.jpg",
-    "fetchedAt": 1797695046043
-  },
-  "https://thenextweb.com/news/nol8-jason-brushe-ai-governance-guardrails-interview": {
-    "image": "https://media.thenextweb.com/2026/12/jason-brushe-nol8-ceo-portrait.jpg",
-    "fetchedAt": 1797695046597
-  },
-  "https://www.geekwire.com/2026/googles-ai-traffic-light-project-now-covers-44-seattle-intersections-saving-drivers-86k-hours-a-year/": {
-    "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/googlelights.png",
-    "fetchedAt": 1797695046987
-  },
-  "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1797695047415
-  },
-  "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1797695047812
-  },
-  "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-    "fetchedAt": 1797695048194
-  },
-  "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-    "fetchedAt": 1797695048572
-  },
-  "https://www.techmeme.com/261219/p10#a261219p10": {
-    "image": null,
-    "fetchedAt": 1797695048959
-  },
-  "https://www.theverge.com/tech/1059462/best-things-installer-2026": {
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0%2C3.4314055370866%2C100%2C93.137188925827&w=1200",
-    "fetchedAt": 1797695049354
-  },
-  "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/": {
-    "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
-    "fetchedAt": 1797695049960
-  },
-  "https://thenextweb.com/news/commvault-post-quantum-backups-vidya-shankaran-interview": {
-    "image": "https://media.thenextweb.com/2026/12/vidya-shankaran-commvault-portrait.jpg",
-    "fetchedAt": 1797695050515
-  },
   "https://www.techmeme.com/261220/p8#a261220p8": {
     "image": null,
     "fetchedAt": 1797782402599
@@ -914,5 +842,65 @@
   "https://thenextweb.com/news/musk-grok-5-not-nerfed-ai-research-rules-ban-rivals": {
     "image": "https://media.thenextweb.com/2026/10/grok-logo-smartphone-laptop-keyboard.jpg",
     "fetchedAt": 1798829229314
+  },
+  "https://thenextweb.com/news/google-pixel-11-price-increase-350-memory": {
+    "image": "https://media.thenextweb.com/2027/01/google-pixel-11-four-colours-back.jpg",
+    "fetchedAt": 1798910342030
+  },
+  "https://www.techmeme.com/270102/p5#a270102p5": {
+    "image": null,
+    "fetchedAt": 1798910342411
+  },
+  "https://www.techmeme.com/270102/p3#a270102p3": {
+    "image": null,
+    "fetchedAt": 1798910342771
+  },
+  "https://thenextweb.com/news/claude-chat-titles-lawsuit-anthropic-sift-ramirez": {
+    "image": "https://media.thenextweb.com/2027/01/phillip-burton-federal-courthouse-san-francisco.jpg",
+    "fetchedAt": 1798910343310
+  },
+  "https://thenextweb.com/news/projectdiscovery-ai-agents-nuclei-public-code-test": {
+    "image": "https://media.thenextweb.com/2026/11/laptop-screen-javascript-code-editor-blue-purple.jpg",
+    "fetchedAt": 1798910343796
+  },
+  "https://www.techmeme.com/270101/p17#a270101p17": {
+    "image": null,
+    "fetchedAt": 1798910344156
+  },
+  "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/": {
+    "image": "https://cdn.geekwire.com/wp-content/uploads/2027/01/blue-origin-new-glenn-booster-jacklyn-april-2026.jpg",
+    "fetchedAt": 1798910344595
+  },
+  "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data": {
+    "image": null,
+    "fetchedAt": 1798910344992
+  },
+  "https://www.techmeme.com/270102/p7#a270102p7": {
+    "image": null,
+    "fetchedAt": 1798910345351
+  },
+  "https://www.techmeme.com/270102/p6#a270102p6": {
+    "image": null,
+    "fetchedAt": 1798910345710
+  },
+  "https://thenextweb.com/news/tesla-deliveries-record-2026-byd-europe": {
+    "image": "https://media.thenextweb.com/2027/01/dark-grey-tesla-model-y-beach-side-view.jpg",
+    "fetchedAt": 1798910346211
+  },
+  "https://thenextweb.com/news/stewart-brand-dies-whole-earth-catalog-well-steve-jobs": {
+    "image": "https://media.thenextweb.com/2027/01/stewart-brand-portrait-2020-blue-shirt-glasses.jpg",
+    "fetchedAt": 1798910346697
+  },
+  "https://thenextweb.com/news/whatsapp-business-keys-stolen-ai-agents-cloudsek": {
+    "image": "https://media.thenextweb.com/2027/01/whatsapp-icon-menu-iphone-home-screen-hand.jpg",
+    "fetchedAt": 1798910347192
+  },
+  "https://thenextweb.com/news/romania-cyberattacks-shops-customers-carrefour-dr-max-suppliers": {
+    "image": "https://media.thenextweb.com/2027/01/medicine-boxes-metal-shelves-pharmacy-stockroom.jpg",
+    "fetchedAt": 1798910347672
+  },
+  "https://thenextweb.com/news/a2a-hack-ai-customer-data-stolen-italy": {
+    "image": "https://media.thenextweb.com/2027/01/electricity-meter-kwh-display-close-up.jpg",
+    "fetchedAt": 1798910348185
   }
 }
